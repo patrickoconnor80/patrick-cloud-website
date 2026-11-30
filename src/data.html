@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Market Data</title>
-<meta name="description" content="Market cycle readout for short-term tops and bottoms (washout chart, Nasdaq 200-day breadth, high-beta leadership, macro backdrop), live SPY/QQQ dealer gamma heatmaps, key levels, and the scheduled economic and market calendar.">
+<meta name="description" content="Market cycle readout for short-term tops and bottoms (washout chart, Nasdaq 200-day breadth, high-beta leadership, macro backdrop, CFTC futures positioning), live SPY/QQQ dealer gamma heatmaps, key levels, and the scheduled economic and market calendar.">
 <link rel="shortcut icon" href="images/favicon.ico" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,12 +42,13 @@
 </div>
 <section class="section">
   <div class="section-head"><span class="section-num">01</span><h2>Market Cycle</h2></div>
-  <p class="lead">Where the broad market sits between a washout and a blow-off, and which way it is moving. The score (&minus;100 to +100) combines fear (VIX level, VIX weekly RSI, VIX term structure), breadth (McClellan oscillators, the share of stocks above their 50- and 200-day averages) and momentum (SPY/QQQ RSI and extension). Its direction sets the phase: <b>Decline</b>, <b>Bottoming</b>, <b>Advance</b>, <b>Topping</b>. High-beta leadership and the macro backdrop sit alongside, kept out of the score. Updated each weekday evening after the close.</p>
+  <p class="lead">Where the broad market sits between a washout and a blow-off, and which way it is moving. The score (&minus;100 to +100) combines fear (VIX level, VIX weekly RSI, VIX term structure), breadth (McClellan oscillators, the share of stocks above their 50- and 200-day averages) and momentum (SPY/QQQ RSI and extension). Its direction sets the phase: <b>Decline</b>, <b>Bottoming</b>, <b>Advance</b>, <b>Topping</b>. High-beta leadership, the macro backdrop and futures positioning (CFTC) sit alongside, kept out of the score. Updated each weekday evening after the close.</p>
   <div id="cy-root"><p style="color:var(--muted);">Loading&hellip;</p></div>
   <div class="flag">
     <div class="flag-lbl">How to read it</div>
     <p style="margin:0 0 8px;">The two ends do not carry equal weight. Washouts cluster near tradeable lows: fear, breadth and momentum break together and snap back fast, and the better entries have come on the turn (Bottoming) rather than the first dip. Overheated readings are a warning, not a sell signal: the index has usually kept grinding higher, but high-beta stocks (SPHB) have gone roughly nowhere over the following three months. Tops tend to be processes, with beta leadership and breadth fading while the index holds up; bottoms tend to be events.</p>
     <p style="margin:0 0 8px;">The macro panel is about the tide, not the timing. Rates, inflation expectations, credit and the dollar move over months and do not mark tops and bottoms, but they decide how hard high-beta stocks can run once a bottom is in.</p>
+    <p style="margin:0 0 8px;">The positioning panel only counts on the way down. When asset managers and leveraged funds have cut their net futures exposure to a 3-year low, most of the forced selling is done; a crowded reading at the top has not been a reliable warning.</p>
     <p style="margin:0;">Scoring: fixed bands for VIX (14&ndash;28), VIX weekly RSI (35&ndash;70), VIX/VIX3M (0.82&ndash;1.02), Nasdaq % above 200-day (15&ndash;75%) and RSI (30&ndash;70); the McClellan oscillators, % above 50-day and SPY extension are scored by percentile over the prior three years. Breadth is computed from today&rsquo;s S&amp;P 1500, Nasdaq-100 and Nasdaq-listed members (stand-ins for $NYMO, $NAMO and $NAA200R), so it carries survivorship bias: delisted losers drop out, and the Nasdaq 200-day series runs several points above StockCharts&rsquo; version. Not a recommendation to trade.</p>
   </div>
 
@@ -205,6 +206,7 @@
   }
   function pct(v, d) { return v == null ? '&mdash;' : (v > 0 ? '+' : '') + v.toFixed(d == null ? 1 : d) + '%'; }
   function sgn(v) { return (v > 0 ? '+' : '') + v; }
+  function ord(n) { n = Math.round(n); var t = n % 100, u = n % 10; return n + ((t > 10 && t < 14) ? 'th' : u === 1 ? 'st' : u === 2 ? 'nd' : u === 3 ? 'rd' : 'th'); }
 
   // ---------- cycle clock: x = direction (5-day change), y = smoothed level
   function clock(h, cur) {
@@ -494,6 +496,39 @@
         mgrid.appendChild(card);
       });
       root.appendChild(mg);
+    }
+
+    // futures positioning (CFTC), bottom side only
+    if (c.positioning && c.positioning.markets) {
+      var ZC = {'Washed out': '#2563eb', 'Light': '#60a5fa', 'Normal': '#9ca3af', 'Crowded': '#9ca3af'};
+      var pc = document.createElement('div'); pc.className = 'cy-card'; pc.id = 'positioning';
+      var pm = c.positioning.markets;
+      pc.innerHTML = '<div class="cy-h3"><span>Futures positioning: asset managers + leveraged funds, net long (CFTC, weekly, not in the score)</span><span>positions as of <b>' + esc(pm[0].positions) + '</b></span></div><div class="cy-two"></div>' +
+        '<p class="cy-note"><b>What it measures.</b> From the CFTC Traders in Financial Futures report: asset managers&rsquo; plus leveraged funds&rsquo; net long contracts as a share of open interest, ranked against the past 3 years. The same idea as the prime-broker &ldquo;hedge fund net leverage&rdquo; charts that circulate after selloffs, but public and free. <b>Read the low end only.</b> A rank in the bottom 10% means big money has already cut or hedged, which has come before better-than-normal returns in the S&amp;P 500 (and in the Nasdaq-100, a rank in the bottom 25%). The edge is modest and the signal arrives with a 3-day lag. A crowded reading (top 10%) has not marked tops: returns afterwards were about normal, so it is not a sell signal. Futures are only a slice of positioning; funds hedge with options and single stocks too.</p>';
+      var grid2 = pc.querySelector('.cy-two');
+      pm.forEach(function (mk) {
+        var box = document.createElement('div');
+        var zc = ZC[mk.zone] || '#9ca3af';
+        box.innerHTML = '<div class="ind-hd"><span class="ind-name">' + esc(mk.label) + '</span><span class="ind-val">' + ord(mk.pct) + ' pct <span class="cy-chip" style="background:' + zc + ';">' + esc(mk.zone) + '</span></span></div>' +
+          '<div class="pos-plot"></div>' +
+          '<ul class="cy-kv"><li><span>Net long, % of open interest</span><b>' + mk.net.toFixed(1) + '% (' + sgn(mk.chg4.toFixed(1)) + ' in 4 wks)</b></li>' +
+          '<li><span>Asset managers / leveraged funds</span><b>' + sgn(mk.am.toFixed(1)) + '% / ' + sgn(mk.lf.toFixed(1)) + '%</b></li></ul>' +
+          '<div class="table-wrap"><table class="simple"><thead><tr><th>Rank (3 yr)</th><th>Weeks</th><th>' + esc(mk.etf) + ' 1 mo</th><th>' + esc(mk.etf) + ' 3 mo</th><th>Up after 3 mo</th></tr></thead><tbody>' +
+          mk.backtest.concat([Object.assign({name: 'All weeks'}, mk.base)]).map(function (r) {
+            return '<tr' + (r.name === mk.zone ? ' class="cy-now"' : '') + '><td>' + (ZC[r.name] && r.name !== 'Normal' && r.name !== 'Crowded' ? '<span style="color:' + ZC[r.name] + ';">&#9679;</span> ' : '') + esc(r.name) +
+              (r.lo != null ? ' <span style="color:var(--muted);font-size:12px;">(' + r.lo + '&ndash;' + r.hi + ')</span>' : '') + '</td><td>' + r.weeks + '</td><td>' + pct(r.r4) + '</td><td>' + pct(r.r13) + '</td><td>' + (r.win13 == null ? '&mdash;' : r.win13 + '%') + '</td></tr>';
+          }).join('') + '</tbody></table></div><p class="cy-note">Weekly, ' + esc(mk.from) + '&ndash;now, entering at the Friday close when each report is published.</p>';
+        var hd = mk.hist.filter(function (h) { return h.p != null; });
+        box.querySelector('.pos-plot').appendChild(timeChart({
+          data: hd, W: 420, H: 190, axis: {key: 'p', lo: 0, hi: 100, ticks: [0, 10, 25, 50, 90, 100], fmt: function (g) { return g; }},
+          bands: [[0, 10, '#2563eb', .12], [10, 25, '#60a5fa', .08]],
+          sw: 1.5,
+          colorFn: function (a, b) { return b <= 10 ? '#2563eb' : b <= 25 ? '#60a5fa' : 'var(--ink-strong)'; },
+          tip: function (h) { return h.d + ' &middot; rank ' + h.p + ' &middot; net ' + h.c.toFixed(1) + '% of OI'; }
+        }));
+        grid2.appendChild(box);
+      });
+      root.appendChild(pc);
     }
 
     // alert replay: every alert the current rules would have sent, and what high beta did next
