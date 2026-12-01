@@ -23,6 +23,18 @@
   .talk b { display: inline-block; width: 3.1rem; text-indent: 0; font-weight: 600; color: var(--sub); }
   .talk .you b { color: var(--accent); }
 
+  /* Line lists */
+  .line-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin: 1rem 0; }
+  .lines { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 0.75rem 0.95rem; }
+  .lines h3 { margin: 0 0 0.15rem; font-size: 1rem; color: var(--accent); }
+  .lines .when { font-size: 0.85rem; color: var(--sub); margin: 0 0 0.35rem; line-height: 1.4; }
+  .lines ul { margin: 0; padding-left: 1.1rem; font-size: 0.94rem; }
+  .lines li { margin: 0.3rem 0; line-height: 1.4; }
+  .sig { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.8rem; margin: 1rem 0; }
+  .sig > div { border: 1px solid var(--line); border-top: 4px solid var(--ev-early); border-radius: 8px; background: var(--card); padding: 0.6rem 0.85rem; font-size: 0.92rem; }
+  .sig .go { border-top-color: var(--ev-strong); } .sig .hold { border-top-color: var(--ev-moderate); } .sig .stop { border-top-color: var(--accent); }
+  .sig h3 { margin: 0 0 0.2rem; font-size: 0.98rem; } .sig ul { margin: 0; padding-left: 1.1rem; }
+  @media (max-width: 640px) { .line-grid, .sig { grid-template-columns: 1fr; } }
   @media (max-width: 600px) {
     table.swap, .swap tbody, .swap tr, .swap td { display: block; }
     .swap thead { display: none; }
@@ -48,10 +60,11 @@
     <div class="box take">
       <h3>Do</h3>
       <ul>
+        <li>Walk over within a few seconds, relaxed and smiling</li>
         <li>Open with something playful about right now</li>
         <li>Ask why and how it felt, not what</li>
         <li>Follow her answer before starting a new topic</li>
-        <li>Give some of your own story back</li>
+        <li>Answer with a statement, then ask again</li>
         <li>Smile when you tease</li>
         <li>Leave while it's still fun, with a plan to meet again</li>
       </ul>
@@ -62,12 +75,17 @@
         <li>Fire off interview questions</li>
         <li>Tease her looks, family, job or money</li>
         <li>Tease twice in a row without warmth between</li>
-        <li>Explain or apologize for a joke</li>
+        <li>Over-explain a joke</li>
+        <li>Wait for a perfect line. “Hi” works</li>
         <li>Push a flirt that didn't land</li>
       </ul>
     </div>
   </div>
 </div>
+
+<nav class="toc"><div class="toc-title">On this page</div><ol>
+  <li><a href="#how">How it fits together</a></li><li><a href="#before">Before you walk over</a></li><li><a href="#openers">Openers</a></li><li><a href="#banter">Banter</a></li><li><a href="#charm">Charm</a></li><li><a href="#tension">Sexual tension</a></li><li><a href="#body">Body language and touch</a></li><li><a href="#signals">Reading her</a></li><li><a href="#unstuck">When it stalls or misses</a></li><li><a href="#close">Getting the date</a></li><li><a href="#together">Put together</a></li><li><a href="#skip">What to leave out</a></li><li><a href="#studies">What the studies found</a></li><li><a href="#drills">Practice</a></li>
+</ol></nav>
 
 <h2 id="how">How it fits together</h2>
 
@@ -117,6 +135,44 @@
   <p class="fig-caption">Not a one-way order. Banter opens, charm fills most of the time, hints go in throughout.</p>
 </div>
 
+<section class="lever" id="before">
+<h2>Before you walk over</h2>
+<p>You aren't trying to get a number. You're finding out whether she's fun to talk to. That takes the pressure off both of you, and it's the mindset nearly every source comes back to.</p>
+<ul>
+  <li><strong>Warm up first.</strong> Talk to the bartender, the barista, the guy next to you. You'll already be social when it counts.</li>
+  <li><strong>Be good to the room.</strong> Introduce people, include her friends, be friendly to everyone. It's attractive and it makes approaching normal.</li>
+  <li><strong>Look for an opening.</strong> A glance back, a smile, a relaxed posture. Skip it if she's rushing, wearing headphones, deep in a book, or somewhere dark or empty.</li>
+  <li><strong>Go quickly.</strong> Hovering builds nerves in you and makes her wary.</li>
+  <li><strong>Come from the side or front, never behind.</strong> Hands visible, talk slightly over your shoulder, then turn in as it warms up. Leave her room to walk away.</li>
+</ul>
+</section>
+
+<section class="lever" id="openers">
+<h2>Openers</h2>
+<p>The opener only has to start the conversation. A smile and a relaxed “hi” beats a clever line said nervously. Observations and guesses usually beat questions, because she doesn't have to do any work to answer.</p>
+<div class="line-grid">
+<div class="lines"><h3>The easy one</h3><p class="when">Works anywhere. Delivery does the rest.</p><ul><li>“Hi. I don't think we've met.”</li><li>“How's your night going so far?”</li><li>“You look like you're having more fun than my table.”</li></ul></div>
+<div class="lines"><h3>Observation</h3><p class="when">Say what you both can see.</p><ul><li>“This line hasn't moved since I was young.”</li><li>“The DJ has played three breakup songs. Somebody check on him.”</li><li>“You two have been staring at that menu like it's a final exam.”</li></ul></div>
+<div class="lines"><h3>Guess</h3><p class="when">Being wrong is the fun part. She'll correct you.</p><ul><li>“Let me guess. You picked this place and they're all pretending to like it.”</li><li>“You have strong teacher energy. The fun one, but kids still fear you.”</li><li>“I'm saying you two are either sisters or you met an hour ago.”</li></ul></div>
+<div class="lines"><h3>Quick opinion</h3><p class="when">Light, and either answer works. Good for groups.</p><ul><li>“Settle something. Is it weird to go to a movie alone?”</li><li>“Latte or cold brew? I trust you for no reason.”</li><li>“My friend says brunch is overrated. I need backup.”</li></ul></div>
+<div class="lines"><h3>Playful</h3><p class="when">Only with a big smile. If she plays, keep the bit going.</p><ul><li>“Thanks for saving my seat.”</li><li>“You look like trouble.”</li><li>“There you are. You're late.”</li><li>“We're in a fight with that table. I need you on my side.”</li></ul></div>
+<div class="lines"><h3>Direct</h3><p class="when">Say it calmly, then go straight to a normal conversation.</p><ul><li>“I saw you from over there and wanted to say hi.”</li><li>“You seem cool and I'd have been annoyed if I didn't come over.”</li><li>“That jacket is great. What's the story with it?”</li></ul></div>
+<div class="lines"><h3>Small favor</h3><p class="when">Easy to say yes to.</p><ul><li>“What should I order? I've made bad choices here before.”</li><li>“Can you watch my drink for ten seconds? I've known you the longest.”</li><li>“I need a gift for my sister and I'm out of my depth. Which one?”</li></ul></div>
+<div class="lines"><h3>She's walking past</h3><p class="when">One sentence, don't block her, let her keep going.</p><ul><li>“I know you're on your way somewhere. I just wanted to say hi.”</li></ul></div>
+</div>
+<h3>By place</h3>
+<div class="line-grid">
+<div class="lines"><h3>Bar or club</h3><ul><li>“Is that drink good or just pretty?”</li><li>“What are we celebrating? It's okay to make something up.”</li><li>Open the whole group, not just her</li></ul></div>
+<div class="lines"><h3>Coffee shop or bookstore</h3><ul><li>“Is that pastry as good as it looks from here?”</li><li>“Is that book worth it? I've started it twice.”</li><li>Keep it short and quiet</li></ul></div>
+<div class="lines"><h3>Party or wedding</h3><ul><li>“How do you know them? I want the version they wouldn't tell.”</li><li>“Which cousin is going to cry during the toast?”</li><li>“Who here should I be scared of?”</li></ul></div>
+<div class="lines"><h3>Class, run club, gym</h3><ul><li>“Be honest, did you know it would be this hard?”</li><li>“Have you done this before, or are you naturally good at it?”</li><li>At a gym, wait until she's done or already chatting</li></ul></div>
+<div class="lines"><h3>Dog</h3><p class="when">The dog does the work.</p><ul><li>“I'd like to meet your dog. You can come too.”</li><li>“He looks like he pays rent.”</li></ul></div>
+<div class="lines"><h3>Dating app</h3><p class="when">Specific to her profile, plus something easy to answer.</p><ul><li>“Your dog looks like he disapproves of your Lisbon trip. Why wasn't he invited?”</li><li>“You ranked tacos over pizza in public. Explain yourself.”</li></ul></div>
+</div>
+<div class="dose"><b>After the opener:</b> comment on the moment, add one thing about yourself, then ask something open. “This line is ridiculous. I've been promising myself this taco all week. What made you come out tonight?”</div>
+<p>“What are you drinking?” is a fact question by itself. It works as an opener because of the tease you do with the answer. Guessing her drink skips a step.</p>
+</section>
+
 <section class="lever" id="banter">
 <h2>1. Banter</h2>
 <p>Open with something playful about what's in front of you, then disagree with the answer. Agreeing with everything is polite and forgettable. A playful disagreement gives her something to push against.</p>
@@ -143,6 +199,16 @@
   <p class="you"><b>You</b>Already planning how to run into me again. Noted.</p>
 </div>
 
+<p>More ways to play, all of them built on what she just said:</p>
+<div class="line-grid">
+<div class="lines"><h3>Agree and exaggerate</h3><p class="when">When she teases you. Never defend yourself.</p><ul><li>“You're so competitive.” “I have a trophy room. There's a tour.”</li><li>“You're late.” “I wanted you to have time to miss me.”</li></ul></div>
+<div class="lines"><h3>Callback</h3><p class="when">Bring back something from earlier. It becomes an inside joke.</p><ul><li>She said she hates olives. Twenty minutes later: “They have an olive plate. I ordered you two.”</li></ul></div>
+<div class="lines"><h3>Assumption</h3><p class="when">Invent a story about her and let her fix it.</p><ul><li>“You're the friend who plans the trip and makes a spreadsheet.”</li><li>“You definitely got kicked out of something as a kid.”</li></ul></div>
+<div class="lines"><h3>Roleplay</h3><p class="when">Cast the two of you in something silly.</p><ul><li>“Okay, we're opening a taco truck. You do sales. I eat the mistakes.”</li><li>“We've been married ten minutes and we're already arguing.”</li></ul></div>
+<div class="lines"><h3>Playful bet</h3><p class="when">Gives you a game and a reason to stay.</p><ul><li>“I bet I can guess your hometown in three. Loser buys.”</li><li>“Darts. If I win, you admit that drink is basic.”</li></ul></div>
+<div class="lines"><h3>Push and pull</h3><p class="when">One warm thing, one playful step back. The warm half must be true.</p><ul><li>“You're really fun. It's a shame about your taste in music.”</li><li>“I like you. I don't trust you with a menu, but I like you.”</li></ul></div>
+</div>
+<p>Say the line, then wait. Let her answer, and play with whatever comes back. Keep it mostly warm with a little challenge, and drop any bit that confuses her. Sarcasm tends to end conversations, so stay silly instead.</p>
 <div class="dose"><b>The rule:</b> tease choices, never things she can't change. Her drink, her pizza order and her sports team are fair game. After a tease, give something real: “Okay, I'll admit that's a good pick.” If she teases you back, it's working. Laugh and take the hit.</div>
 </section>
 
@@ -176,6 +242,16 @@
   <p class="you"><b>You</b>So do you miss it, or was it the right call?</p>
 </div>
 
+<p>The Art of Charm's conversation formula is the same idea: ask, listen, then respond with a <strong>statement</strong> before the next question. Best of all are “we” statements, which point at something you share.</p>
+
+<h3>Questions that go somewhere</h3>
+<div class="line-grid">
+<div class="lines"><h3>Early</h3><p class="when">Positive and easy.</p><ul><li>“What's been the best part of your week?”</li><li>“Working on anything you're excited about?”</li><li>“Got anything fun coming up?”</li><li>“What made you come out tonight?”</li></ul></div>
+<div class="lines"><h3>Getting to know her</h3><ul><li>“Tell me something I'd never guess about you.”</li><li>“What do you love about it?”</li><li>“What were you like at twelve?”</li><li>“Which fictional character are you most like, and why?”</li></ul></div>
+<div class="lines"><h3>Deeper</h3><p class="when">Once she's adding detail you didn't ask for.</p><ul><li>“What would you do if money didn't matter?”</li><li>“What's something you changed your mind about?”</li><li>“Who shaped you most?”</li><li>“What's the big goal right now?”</li></ul></div>
+<div class="lines"><h3>Keep her going</h3><p class="when">The best question is usually about her last sentence.</p><ul><li>“What surprised you about it?”</li><li>“Wait, go back. What happened?”</li><li>“How did that feel?”</li><li>“And then what?”</li></ul></div>
+</div>
+<p>Go deeper in steps. Offer a bit of your own real story first, then see if she goes there too. Compliment what she thinks or how she is, not only how she looks: “I like how your mind works” lands because she hears it less. If you're enjoying yourself, say so.</p>
 <div class="dose"><b>Ask, listen, share, ask.</b> Pick up on the word with feeling in it, here “a change.” Say something true about yourself, then ask the next open question. Without the sharing, even good questions start to feel like an interview.</div>
 </section>
 
@@ -198,9 +274,58 @@
   <p class="you"><b>You</b>I was going to say something clever, but you've got a great smile and I lost it.</p>
 </div>
 
+<div class="line-grid">
+<div class="lines"><h3>Role reversal</h3><p class="when">Cast her as the one chasing.</p><ul><li>“Is this your move? It's working, but still.”</li><li>“Buy me dinner first.”</li><li>“I know what you're doing and I'm going to allow it.”</li></ul></div>
+<div class="lines"><h3>About the two of you</h3><p class="when">Friendly banter teases the topic. Flirting teases the pair.</p><ul><li>“We'd be a terrible influence on each other.”</li><li>“I can't sit next to you. I'll get nothing done.”</li><li>“We'd have one great date and a fight about the music.”</li></ul></div>
+<div class="lines"><h3>Sincere</h3><p class="when">One of these beats ten jokes.</p><ul><li>“I like talking to you.”</li><li>“You're really pretty, and funnier than I expected.”</li><li>“I'm glad I came over.”</li></ul></div>
+</div>
 <p>Most of the tension isn't in the words. Hold eye contact a second longer, slow down, and let a pause sit instead of filling it. At some point say something sincere, because if everything is a joke she can't tell whether you mean it.</p>
 
 <div class="dose"><b>Hint, ease off, read.</b> If she leans in, plays along, asks you questions or finds reasons to stay, go a little further. If she gives short answers, looks around, steps back or stops smiling, drop it and go back to normal talk or wish her a good night. One hint that doesn't land is nothing. Repeating it is the problem.</div>
+</section>
+
+<section class="lever" id="body">
+<h2>Body language and touch</h2>
+<ul>
+  <li><strong>Eyes.</strong> Hold a second longer than normal, smile, look away naturally. Don't stare.</li>
+  <li><strong>Voice.</strong> Slower and a little lower. Pause after a playful line instead of filling the gap.</li>
+  <li><strong>Smile.</strong> With your eyes. Let it build slowly when she says something good.</li>
+  <li><strong>Stance.</strong> Stand tall, shoulders down, hands visible. Lean back more than in. Leaning in and pulling out over and over looks nervous.</li>
+  <li><strong>Position.</strong> Start at an angle or side by side, then turn toward her as it gets better.</li>
+  <li><strong>Pace.</strong> Mix lively moments with slow, still ones. The change is what creates tension.</li>
+</ul>
+<div class="dose"><b>Touch goes in steps.</b> A high five or a brief tap on the arm at a laugh, then let go. If she touches you back, stay there or go one step further. If she's neutral, stay put. If she stiffens or pulls away, no more touch. Let her match each step before the next.</div>
+</section>
+
+<section class="lever" id="signals">
+<h2>Reading her</h2>
+<div class="sig">
+  <div class="go"><h3>Go on</h3><ul><li>Teases you back</li><li>Asks about you</li><li>Adds detail you didn't ask for</li><li>Faces you, closes distance</li><li>Touches you first</li><li>Restarts a dead conversation</li></ul></div>
+  <div class="hold"><h3>Hold</h3><ul><li>Polite but not asking anything</li><li>Laughs, doesn't add</li><li>Body half turned away</li><li>Stay friendly and see if it warms up</li></ul></div>
+  <div class="stop"><h3>Wrap up</h3><ul><li>One-word answers</li><li>Looks around or at her phone</li><li>Steps back</li><li>Mentions a boyfriend</li><li>Deflects twice</li></ul></div>
+</div>
+<p>Look for several signs together. A smile or being nice at work is not a signal. It takes two to flirt: if she isn't playing back, it isn't flirting.</p>
+</section>
+
+<section class="lever" id="unstuck">
+<h2>When it stalls or misses</h2>
+<div class="line-grid">
+<div class="lines"><h3>Out of things to say</h3><ul><li>Go back to something she said earlier: “Wait, you never finished the Chicago story.”</li><li>Comment on the room</li><li>Say something about your own day, then ask hers</li><li>Let the silence sit. Two seconds feels like ten</li></ul></div>
+<div class="lines"><h3>A joke missed</h3><ul><li>“Anyway…” and move on</li><li>“Okay, that one was better in my head.”</li><li>If it actually stung: “Sorry, bad joke.” Once, then a normal question</li></ul></div>
+<div class="lines"><h3>Her friends are there</h3><ul><li>Talk to the friends first and properly</li><li>Never compete with them. If they like you, she relaxes</li><li>If they pull her away, let them: “Go, they need you. Come find me.”</li></ul></div>
+<div class="lines"><h3>She's not interested</h3><ul><li>“No worries. Enjoy your night.”</li><li>Said once, warmly, then actually leave</li><li>Don't ask why, don't come back for another try</li></ul></div>
+</div>
+</section>
+
+<section class="lever" id="close">
+<h2>Getting the date</h2>
+<p>Leave at a high point. Tie the invitation to something you talked about, make it specific and easy, and let her type the number in herself.</p>
+<div class="line-grid">
+<div class="lines"><h3>The ask</h3><ul><li>“I have to get back to my friends, but I want to finish this argument. Coffee this week?”</li><li>“You clearly need a better taco place. Let me take you Thursday.”</li><li>“I'd like to see you again. Put your number in.”</li></ul></div>
+<div class="lines"><h3>If she hesitates</h3><ul><li>“No pressure at all. It was really nice talking to you.”</li><li>An unclear answer counts as no</li></ul></div>
+<div class="lines"><h3>First text</h3><p class="when">Same night or within a day or two. Refer to the conversation.</p><ul><li>“It's the guy who insulted your marg. Still standing by it.”</li><li>Match her length and tone</li><li>Text to set the date, not to have the relationship</li><li>Two unanswered texts and you're done</li></ul></div>
+<div class="lines"><h3>First date</h3><ul><li>Pick somewhere easy for her to get to</li><li>Something to do or look at beats sitting face to face</li><li>No résumé questions</li><li>Put the phone away</li><li>End while it's good, and say you had a good time</li></ul></div>
+</div>
 </section>
 
 <section class="lever" id="together">
@@ -218,17 +343,49 @@
 <p>Playful opener, disagreement, misinterpretation with a hint in it, then a reward and the first real question. From there stay on her thread and drop a tease back in whenever it gets too serious.</p>
 </section>
 
+<section class="lever" id="skip">
+<h2>What to leave out</h2>
+<p>Some of this material, including older Art of Charm episodes, comes from the pickup world. These parts aren't worth keeping:</p>
+<ul class="skip">
+  <li><strong>Negs</strong>Pointing out flaws to lower her confidence. Teasing a drink is different.</li>
+  <li><strong>Fake scarcity</strong>Pretending to be unavailable, or that other women are after you. Have an actual life.</li>
+  <li><strong>Hiding your interest so she chases</strong>Mystery for ten minutes is fun. Past that it reads as not interested.</li>
+  <li><strong>False time limits</strong>“I can only stay a minute” is fine if it's true.</li>
+  <li><strong>Touch to create permission</strong>Touch follows interest. It doesn't make it.</li>
+  <li><strong>Separating her from her friends</strong>Or working on someone who said she has a boyfriend.</li>
+  <li><strong>Memorized routines</strong>Use lines as examples until you hear your own.</li>
+</ul>
+</section>
+
+<section class="lever" id="studies">
+<h2>What the studies found</h2>
+<ul>
+  <li><strong>Skip the cheesy line.</strong> In one experiment, 70 women imagined a man opening with a flippant, direct or innocuous line. For a relationship they preferred direct or innocuous, because flippant seemed less trustworthy and less intelligent. For something short-term, his looks mattered and the line didn't. <a href="https://pubmed.ncbi.nlm.nih.gov/21166329/">Senko &amp; Fyffe 2010</a></li>
+  <li><strong>Follow-up questions work.</strong> People who asked more of them were better liked, and speed daters who asked more got more second dates. <a href="https://doi.org/10.1037/pspi0000097">Huang 2017</a>. The speed-dating part was challenged by other researchers. A later audit <a href="https://pubmed.ncbi.nlm.nih.gov/40111841/">corrected small errors</a> and kept the conclusions.</li>
+  <li><strong>She probably liked you more than you think.</strong> After talking with strangers, people consistently underestimated how much they were liked. <a href="https://pubmed.ncbi.nlm.nih.gov/30183512/">Boothby 2018</a></li>
+  <li><strong>Deeper is less awkward than you expect.</strong> Strangers felt more connected after deep conversations than shallow ones, and overestimated the awkwardness beforehand. <a href="https://pubmed.ncbi.nlm.nih.gov/34591541/">Kardas 2022</a></li>
+  <li><strong>Flirting is hard to see.</strong> In pairs of strangers, people knew when there was no flirting over 80% of the time. Men caught real flirting 36% of the time and women 18%. She may not notice subtle hints, so be a little clearer. <a href="https://news.ku.edu/news/article/2014/06/03/flirting-hard-detect-study-finds">Hall 2014</a></li>
+  <li><strong>But don't assume.</strong> In a speed-meeting study of 199 people, women underestimated men's interest. Men who rated themselves more attractive were more likely to overestimate women's. <a href="https://pubmed.ncbi.nlm.nih.gov/22261567/">Perilloux 2012</a></li>
+</ul>
+</section>
+
 <section>
 <h2 id="drills">Practice</h2>
 <div class="numbers">
   <div class="num"><strong>One thread</strong>Ask three follow-ups on one topic before changing it.</div>
   <div class="num"><strong>No what, only why</strong>One conversation a day without a favorite-anything question.</div>
+  <div class="num"><strong>Three hellos</strong>Say hi to three strangers a day, with nothing to gain.</div>
+  <div class="num"><strong>Statement first</strong>Respond with a statement before every question.</div>
+  <div class="num"><strong>Hold the pause</strong>After a playful line, count two seconds before talking.</div>
+  <div class="num"><strong>5% more</strong>Be slightly more social than usual everywhere. One extra comment.</div>
   <div class="num"><strong>One playful disagreement</strong>With anyone: barista, coworker, friend.</div>
   <div class="num"><strong>One misinterpretation</strong>Friends first. If they laugh, the delivery is right.</div>
 </div>
 </section>
 
-<p class="stub">Running notes from listening to The Art of Charm, with examples and adjustments added.</p>
+<h2 id="sources">Sources</h2>
+<p class="more"><a href="https://theartofcharm.com/podcast/episode-4-opening">Art of Charm: Opening</a> · <a href="https://theartofcharm.com/podcast-episodes/art-of-charm-podcast-the-art-of-breaking-the-ice-episode-710">Breaking the Ice</a> · <a href="https://theartofcharm.com/podcast/episode-8-banter-part-2">Banter Part 2</a> · <a href="https://theartofcharm.com/art-of-personal-development/toolbox-3-steps-to-break-out-of-small-talk-and-instantly-build-rapport">Small Talk</a> · <a href="https://theartofcharm.com/how-to-flirt-complete-guide/">How to Flirt</a> · <a href="https://theartofcharm.com/art-of-dating/banter-examples-from-a-to-z">Witty Banter</a> · <a href="https://theartofcharm.com/art-of-dating/a-mindset-that-can-turn-any-playful-banter-into-flirting-with-examples">Flirty Banter</a> · <a href="https://theartofcharm.com/art-of-dating/keeping-it-light-can-banter-be-flirting">Banter or Flirting</a> · <a href="https://theartofcharm.com/art-of-dating/approach-girl-public">Approaching in Public</a> · <a href="https://theartofcharm.com/art-of-dating/how-to-approach-a-girl-youve-never-met">Someone You've Never Met</a> · <a href="https://theartofcharm.com/art-of-dating/pick-girl-club">At a Club</a> · <a href="https://goodmenproject.com/featured-content/5-ways-to-flirt-when-youre-afraid-they-wont-reciprocate/">Matthew Hussey</a> · <a href="https://www.artofmanliness.com/people/relationships/a-playbook-for-modern-dating-podcast">Logan Ury on Art of Manliness</a> · <a href="https://nextbigideaclub.com/magazine/best-conversationalist-room-bookbite/61705/">Vanessa Van Edwards</a> · <a href="https://www.scienceofpeople.com/how-to-approach-girls/">Science of People</a> · <a href="https://www.cosmopolitan.in/amp/relationships/features/story/i-start-with-eye-contact-first-your-guide-to-pulling-people-irl-from-the-women-who-do-it-1380098-2026-04-26">Cosmopolitan</a></p>
+<p class="stub">Running notes. Advice is paraphrased from the sources. Most example lines are written for this page, and a few short ones come from the sources.</p>
 
 </body>
 </html>
