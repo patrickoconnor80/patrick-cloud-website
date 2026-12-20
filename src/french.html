@@ -24,6 +24,15 @@
   .talk .gloss { display: block; font-size: 0.85rem; font-style: italic; color: var(--sub); margin-bottom: 0.45rem; }
   .talk-note { font-size: 0.9rem; color: var(--sub); margin-top: -0.4rem; }
   .key { font-size: 0.92rem; }
+  .say-btn { display: inline-flex; align-items: center; justify-content: center; width: 1.6rem; height: 1.6rem; margin-left: 0.4rem; padding: 0; vertical-align: middle; text-indent: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--card); color: var(--accent); cursor: pointer; }
+  .say-btn:hover, .say-btn:focus-visible { background: var(--accent); color: #fff; }
+  [data-say] { cursor: pointer; }
+  [data-say].say-inline { border-bottom: 1px dotted var(--accent); }
+  .speaking { background: color-mix(in srgb, var(--accent) 16%, transparent); border-radius: 3px; }
+  .play-all { float: right; font: inherit; font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 0.1rem 0.6rem; cursor: pointer; }
+  .play-all:hover { background: var(--accent); color: #fff; }
+  .listen { font-size: 0.9rem; color: var(--sub); margin: 0.8rem 0; }
+  .listen label { white-space: nowrap; margin-left: 0.5rem; cursor: pointer; }
 </style>
 </head>
 <body>
@@ -237,5 +246,79 @@
 </ul>
 </div>
 
+<script>
+/* Tap-to-hear: uses the device's own French text-to-speech voice. */
+(function () {
+  if (!('speechSynthesis' in window) || !window.SpeechSynthesisUtterance) return;
+  var synth = window.speechSynthesis, voice = null, slow = false;
+  var ICON = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a4.5 4.5 0 0 1 0 7M18.5 6a8 8 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+
+  function pickVoice() {
+    var fr = synth.getVoices().filter(function (v) { return /^fr/i.test(v.lang); });
+    function score(v) {
+      return (/fr[-_]FR/i.test(v.lang) ? 4 : 0) + (/premium|enhanced|neural|natural/i.test(v.name) ? 3 : 0) +
+        (/thomas|audrey|aur[ée]lie|marie|google|microsoft|denise|henri/i.test(v.name) ? 2 : 0) +
+        (/grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley|jacques/i.test(v.name) ? -6 : 0) + (v.localService ? 1 : 0);
+    }
+    fr.sort(function (a, b) { return score(b) - score(a); });
+    voice = fr[0] || null;
+  }
+  pickVoice();
+  if (synth.addEventListener) synth.addEventListener('voiceschanged', pickVoice);
+
+  function textOf(el) {
+    var c = el.cloneNode(true);
+    c.querySelectorAll('.say-fr, .say-btn').forEach(function (n) { n.remove(); });
+    return c.textContent.replace(/\([^)]*\)/g, ' ').replace(/…/g, ' ').replace(/\s\/\s/g, ', ').replace(/\s+/g, ' ').trim();
+  }
+  function clearMarks() { document.querySelectorAll('.speaking').forEach(function (n) { n.classList.remove('speaking'); }); }
+  function speak(els) {
+    synth.cancel(); clearMarks();
+    els.forEach(function (el) {
+      var u = new SpeechSynthesisUtterance(textOf(el));
+      u.lang = voice ? voice.lang : 'fr-FR';
+      if (voice) u.voice = voice;
+      u.rate = slow ? 0.6 : 0.9;
+      u.onstart = function () { clearMarks(); el.classList.add('speaking'); };
+      u.onend = u.onerror = function () { el.classList.remove('speaking'); };
+      synth.speak(u);
+    });
+  }
+
+  var seen = new Set();
+  document.querySelectorAll('td[lang="fr"], .talk span[lang="fr"], p [lang="fr"], li [lang="fr"]').forEach(function (el) {
+    if (seen.has(el) || el.closest('.talk-label')) return;
+    seen.add(el);
+    el.setAttribute('data-say', '');
+    el.addEventListener('click', function (e) { if (!e.target.closest('a')) speak([el]); });
+    if (el.matches('td, .talk span')) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'say-btn'; b.innerHTML = ICON;
+      b.setAttribute('aria-label', 'Hear: ' + textOf(el));
+      b.addEventListener('click', function (e) { e.stopPropagation(); speak([el]); });
+      var say = el.querySelector('.say-fr');
+      if (say) el.insertBefore(b, say); else el.after(b);
+    } else {
+      el.classList.add('say-inline');
+    }
+  });
+
+  document.querySelectorAll('.talk').forEach(function (t) {
+    var label = t.querySelector('.talk-label');
+    if (!label) return;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'play-all'; b.textContent = '▶ Play all';
+    b.addEventListener('click', function () { speak([].slice.call(t.querySelectorAll('span[lang="fr"]'))); });
+    label.appendChild(b);
+  });
+
+  var bar = document.createElement('div');
+  bar.className = 'listen';
+  bar.innerHTML = 'Tap any French phrase or the speaker to hear it. <label><input type="checkbox" id="say-slow"> Slower</label>';
+  var dose = document.querySelector('.dose');
+  dose.parentNode.insertBefore(bar, dose.nextSibling);
+  document.getElementById('say-slow').addEventListener('change', function (e) { slow = e.target.checked; });
+})();
+</script>
 </body>
 </html>
