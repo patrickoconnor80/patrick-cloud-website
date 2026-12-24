@@ -237,6 +237,8 @@ sup.cite a:hover{text-decoration:underline;}
 .fig-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
 .fig-panel{border:1px solid var(--rule);background:var(--card);border-radius:4px;padding:8px;}
 .fig-cap{font-size:15px;color:var(--ink-soft);font-style:italic;margin-top:10px;line-height:1.5;}
+  ol.story{margin:14px 0 18px;padding-left:22px;}
+  ol.story li{margin-bottom:11px;line-height:1.6;}
 media (max-width:560px){.fig-pair{grid-template-columns:1fr;}}
 .chain{
   font-family:'IBM Plex Mono',monospace;font-size:13.5px;line-height:1.75;
@@ -569,6 +571,86 @@ media (prefers-reduced-motion:no-preference){
 <div class="mech">
   <div class="mech-lbl">Why this part exists</div>
   <p style="margin-top:0;">This section was rewritten in December 2026 after Chris Masterjohn published a hangover model built from a library of 514 hangover studies. The earlier version of this paper said the hangover was "mostly acetaldehyde, dehydration, poor sleep and inflammation." That sentence was the conventional account, it was uncited, and the human data are against it. The correction is his; the assessment of his own model below is mine.</p>
+</div>
+<h3><span class="h3num">II.0</span>The whole argument, in order</h3>
+<p>The rest of this part is long, so here is the shape of it first. Six steps, each of which the sections below defend or qualify.</p>
+<ol class="story">
+<li><strong>Ethanol and methanol compete for the same enzyme, and ethanol wins.</strong> Both are cleared by alcohol dehydrogenase, and ethanol binds it far more tightly. So while you are drinking, methanol clearance nearly stops. This is not speculative: it is why ethanol is a recognised antidote for methanol poisoning (II.3).</li>
+<li><strong>Meanwhile ethanol becomes acetaldehyde, which is genuinely toxic</strong> &mdash; it forms adducts on proteins, drives oxidation, and is a recognised carcinogen. But when researchers measured blood acetaldehyde against next-day symptoms in people, the link was not there (II.1). It does real damage; it does not appear to be what you feel on Sunday.</li>
+<li><strong>The methanol pool grows, and most of it is yours.</strong> Some arrives in the glass, but your gut flora produce methanol continuously at around 15&nbsp;mg an hour, and with ADH occupied none of it can be disposed of. For a clean spirit the drink is a tenth to a fifth of the total (II.6).</li>
+<li><strong>When ethanol finally clears, the block lifts and the pool converts</strong> &mdash; to formaldehyde, then immediately to formate. The timing is the whole appeal of this model: it is the only proposed mechanism whose curve rises when the symptoms do, rather than peaking while you still feel fine (II.3).</li>
+<li><strong>Formate inhibits complex IV</strong>, the terminal enzyme of the respiratory chain, which is the same target as cyanide. Block it modestly and broadly and you get fatigue, headache, nausea, light sensitivity and poor concentration, with no fever and self-resolving &mdash; which is a fair description of a hangover (II.3, II.6).</li>
+<li><strong>The folate cycle is the drain, and this is where the nutrients come in.</strong> Tetrahydrofolate picks formate up and it leaves as CO<sub>2</sub>. Folate and B12 status set the capacity of that drain, glycine may free up carriers, and <em>this</em> is where acetaldehyde gets back into the story &mdash; not as the direct cause of the morning, but as the thing that degrades the machinery clearing the formate (II.4).</li>
+</ol>
+<p><strong>One more thread runs alongside all of this.</strong> Formate explains the energy symptoms but not the anxiety, and for many people anxiety is the hangover. That needs a second mechanism, the nervous system's rebound after ethanol leaves, and it is the subject of II.5. The two stories are independent, they cover different symptoms, and both are candidates rather than settled accounts.</p>
+
+<div class="fig fig-wide">
+<svg viewBox="0 0 560 540" role="img" aria-label="The whole hangover chain in one diagram. While you drink, ethanol occupies alcohol dehydrogenase and is converted to acetaldehyde and then acetate, while methanol is outcompeted and waits. The methanol pool grows from two sources, the drink and your own gut flora. When ethanol clears, the pool is converted through formaldehyde to formate. Formate then either inhibits complex IV, producing the symptoms, or is cleared by the folate cycle and breathed out as carbon dioxide. A separate arrow shows acetaldehyde damaging the folate drain. Four numbered markers show where interventions act: at the block, at the pool, at the drain and at complex IV.">
+<defs>
+<marker id="mA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3d453c"/></marker>
+<marker id="mR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a8562f"/></marker>
+</defs>
+
+<text x="18" y="20" font-family="IBM Plex Mono" font-size="9" letter-spacing="1.5" fill="#4a5d3a">1 &middot; WHILE YOU DRINK</text>
+<rect x="20" y="32" width="130" height="32" rx="3" fill="rgba(168,86,47,.10)" stroke="#a8562f" stroke-width="1"/>
+<text x="85" y="52" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" letter-spacing="1" fill="#a8562f">ETHANOL</text>
+<rect x="20" y="86" width="130" height="32" rx="3" fill="#fffefb" stroke="#d9d4c4" stroke-width="1"/>
+<text x="85" y="106" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" letter-spacing="1" fill="#3d453c">METHANOL</text>
+<rect x="196" y="48" width="64" height="54" rx="3" fill="#efece1" stroke="#3d453c" stroke-width="1.2"/>
+<text x="228" y="80" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" letter-spacing="1" fill="#1a1f1a">ADH</text>
+<path d="M150,48 L192,60" stroke="#a8562f" stroke-width="1.8" marker-end="url(#mR)"/>
+<path d="M150,102 L176,94" stroke="#3d453c" stroke-width="1.2" opacity=".5"/>
+<path d="M181,97 L191,87 M191,97 L181,87" stroke="#a8562f" stroke-width="1.6"/>
+<text x="150" y="134" text-anchor="middle" font-family="Newsreader" font-size="12.5" font-style="italic" fill="#3d453c">outcompeted, so it waits</text>
+<rect x="306" y="42" width="150" height="32" rx="3" fill="rgba(168,86,47,.10)" stroke="#a8562f" stroke-width="1"/>
+<text x="381" y="62" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" letter-spacing="1" fill="#a8562f">ACETALDEHYDE</text>
+<path d="M260,68 L302,58" stroke="#3d453c" stroke-width="1.5" marker-end="url(#mA)"/>
+<text x="470" y="62" font-family="Newsreader" font-size="12.5" font-style="italic" fill="#3d453c">acetate</text>
+<path d="M458,58 L484,58" stroke="#3d453c" stroke-width="1" opacity=".45"/>
+
+<text x="18" y="166" font-family="IBM Plex Mono" font-size="9" letter-spacing="1.5" fill="#4a5d3a">2 &middot; THE POOL BUILDS</text>
+<rect x="20" y="178" width="330" height="54" rx="3" fill="#fffefb" stroke="#3d453c" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="185" y="199" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" letter-spacing="1" fill="#1a1f1a">METHANOL POOL, GROWING</text>
+<text x="185" y="219" text-anchor="middle" font-family="Newsreader" font-size="12.5" font-style="italic" fill="#3d453c">your gut flora ~15 mg/h &middot; the drink ~7 mg a shot</text>
+<path d="M85,118 L85,174" stroke="#3d453c" stroke-width="1.2" marker-end="url(#mA)"/>
+
+<text x="18" y="266" font-family="IBM Plex Mono" font-size="9" letter-spacing="1.5" fill="#4a5d3a">3 &middot; ETHANOL CLEARS, THE BLOCK LIFTS</text>
+<rect x="20" y="278" width="330" height="34" rx="3" fill="#efece1" stroke="#3d453c" stroke-width="1"/>
+<text x="185" y="299" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" letter-spacing=".8" fill="#1a1f1a">METHANOL &#8594; FORMALDEHYDE &#8594; FORMATE</text>
+<path d="M185,232 L185,274" stroke="#3d453c" stroke-width="1.2" marker-end="url(#mA)"/>
+
+<text x="18" y="346" font-family="IBM Plex Mono" font-size="9" letter-spacing="1.5" fill="#4a5d3a">4 &middot; THE MORNING</text>
+<rect x="190" y="356" width="150" height="34" rx="3" fill="rgba(168,86,47,.14)" stroke="#a8562f" stroke-width="1.4"/>
+<text x="265" y="378" text-anchor="middle" font-family="IBM Plex Mono" font-size="10.5" letter-spacing="1.2" fill="#a8562f">FORMATE</text>
+<path d="M185,312 L185,334 L265,334 L265,352" stroke="#3d453c" stroke-width="1.2" fill="none" marker-end="url(#mA)"/>
+
+<path d="M196,390 L130,424" stroke="#a8562f" stroke-width="1.5" marker-end="url(#mR)"/>
+<path d="M334,390 L400,424" stroke="#4a5d3a" stroke-width="1.5" marker-end="url(#mA)"/>
+<rect x="20" y="430" width="220" height="44" rx="3" fill="rgba(168,86,47,.08)" stroke="#a8562f" stroke-width="1"/>
+<text x="130" y="449" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" letter-spacing=".8" fill="#a8562f">INHIBITS COMPLEX IV</text>
+<text x="130" y="466" text-anchor="middle" font-family="Newsreader" font-size="12.5" font-style="italic" fill="#3d453c">the terminal step</text>
+<rect x="300" y="430" width="240" height="44" rx="3" fill="rgba(74,93,58,.07)" stroke="#4a5d3a" stroke-width="1"/>
+<text x="420" y="449" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" letter-spacing=".8" fill="#4a5d3a">OR THF CARRIES IT AWAY</text>
+<text x="420" y="466" text-anchor="middle" font-family="Newsreader" font-size="12.5" font-style="italic" fill="#3d453c">breathed out as CO&#8322;</text>
+
+<text x="130" y="500" text-anchor="middle" font-family="Newsreader" font-size="13" fill="#3d453c">fatigue, headache, nausea,</text>
+<text x="130" y="517" text-anchor="middle" font-family="Newsreader" font-size="13" fill="#3d453c">light sensitivity, poor focus</text>
+<text x="420" y="500" text-anchor="middle" font-family="Newsreader" font-size="13" fill="#3d453c">folate and B12 set this rate;</text>
+<text x="420" y="517" text-anchor="middle" font-family="Newsreader" font-size="13" fill="#3d453c">glycine may free carriers</text>
+
+<path d="M420,74 L420,426" stroke="#a8562f" stroke-width="1.1" stroke-dasharray="3 4" fill="none" marker-end="url(#mR)"/>
+<text x="430" y="206" font-family="IBM Plex Mono" font-size="8.5" letter-spacing=".8" fill="#a8562f">ACETALDEHYDE</text>
+<text x="430" y="220" font-family="IBM Plex Mono" font-size="8.5" letter-spacing=".8" fill="#a8562f">DAMAGES</text>
+<text x="430" y="234" font-family="IBM Plex Mono" font-size="8.5" letter-spacing=".8" fill="#a8562f">THE DRAIN</text>
+
+<g fill="#fffefb" stroke="#b78a2e" stroke-width="1.4">
+<circle cx="171" cy="34" r="10"/><circle cx="366" cy="205" r="10"/><circle cx="530" cy="416" r="10"/><circle cx="230" cy="416" r="10"/>
+</g>
+<g font-family="IBM Plex Mono" font-size="10" fill="#b78a2e" text-anchor="middle">
+<text x="171" y="38">1</text><text x="366" y="209">2</text><text x="530" y="420">3</text><text x="230" y="420">4</text>
+</g>
+</svg>
+<p class="fig-cap">The whole chain. Ethanol holds ADH, so methanol waits while its pool grows from the drink and from your own gut flora. When ethanol clears, the pool converts to formate, which either inhibits complex IV or is carried off by the folate cycle. Acetaldehyde's contribution is the dashed line: it does not cause the morning directly, it damages the drain. The numbered points are where anything can act &mdash; <b>1</b> shorten the block (eat, drink less, drink earlier), <b>2</b> shrink the pool (fewer congeners, less pectin), <b>3</b> protect the drain (folate and B12 status), <b>4</b> the target itself, where the only attempt is red light in rats.</p>
 </div>
 
 <h3><span class="h3num">II.1</span>Real damage, wrong explanation</h3>
@@ -1197,6 +1279,25 @@ media (prefers-reduced-motion:no-preference){
 </div>
 
 <div class="takeaway"><b>Where this leaves the hangover:</b> the formate model is the only proposal whose timing matches the symptoms, its two end-pieces are solid clinical toxicology, and its middle is unmeasured. It deserves a trial, not a protocol. Meanwhile the one thing that reliably works is the boring one, and it is the same answer as the rest of this paper: less.</div>
+
+<h3><span class="h3num">II.8</span>What the night costs you anyway</h3>
+<p>II.1 graded acetaldehyde, dehydration, inflammation and oxidative stress as explanations for the <em>hangover</em>, and all four failed. That is a narrow verdict and it is easy to misread as a general acquittal. Graded instead as <em>damage</em>, on a timescale of years rather than hours, the same list does much better &mdash; and the work in II.4 added one item the earlier version of this paper did not have.</p>
+<div class="table-wrap"><table class="matrix even">
+<thead><tr><th>Cost</th><th>What it actually does</th><th>Where</th></tr></thead>
+<tbody>
+<tr><td><strong>Acetaldehyde, systemic</strong></td><td>Binds proteins and DNA and forms adducts. A Group&nbsp;1 carcinogen in the context of drinking, and the ALDH2-deficient flushing phenotype carries a much higher oesophageal cancer risk &mdash; the closest thing to a natural experiment anyone has.</td><td>II.1, Part&nbsp;I</td></tr>
+<tr><td><strong>Acetaldehyde, colonic</strong></td><td>A separate pool, and a far more concentrated one: under disulfiram it ran eight times the blood level in rats.<sup class="cite"><a href="#r101">101</a></sup> Gut bacteria make it from ethanol that diffuses into the colon, and it is a recognised local carcinogen. This is the pool a probiotic could plausibly reach.</td><td>II.7</td></tr>
+<tr><td><strong>Folate and B12 depletion</strong><br><span class="ev ev-inf">Inferred</span></td><td><strong>The new one.</strong> Three routes at once: chronic alcohol suppresses the intestinal folate carrier, lowers hepatic stores and raises urinary losses;<sup class="cite"><a href="#r83">83</a></sup> acetaldehyde-driven superoxide cleaves folates outright, with 5-methyl-THF the most susceptible;<sup class="cite"><a href="#r82">82</a></sup> and acetaldehyde adducts methionine synthase, trapping what is left.<sup class="cite"><a href="#r81">81</a></sup> In a field synopsis of early-onset colorectal cancer, alcohol appears as a risk factor and folate intake as a protective one.<sup class="cite"><a href="#r108">108</a></sup> That is two factors pointing opposite ways in one analysis, not a test of the interaction &mdash; but the interaction is what II.4's mechanism predicts.</td><td>II.4</td></tr>
+<tr><td><strong>NADH overload</strong></td><td>Oxidising ethanol floods the cell with NADH, which shuts down fat burning and builds fat up. Most people drinking more than about 40&nbsp;g a day get a fatty liver.</td><td>Part&nbsp;I</td></tr>
+<tr><td><strong>Gut endotoxin</strong></td><td>Alcohol loosens the gut wall, bacterial endotoxin reaches the liver, and Kupffer cells inflame. This is the step that turns fat into inflammation.</td><td>Part&nbsp;I</td></tr>
+<tr><td><strong>Oxidative stress</strong></td><td>Inconsistent as a hangover marker, but CYP2E1 is induced by regular drinking and generates oxidants as it works. The acute and chronic cases are genuinely different.</td><td>II.1, Part&nbsp;I</td></tr>
+<tr><td><strong>Dehydration and electrolytes</strong></td><td>Not the cause of the morning, but real: vasopressin is suppressed, sodium rises and potassium falls. It matters for anyone on diuretics, in heat, or exercising the next day.</td><td>II.1</td></tr>
+<tr><td><strong>Sleep architecture</strong></td><td>Ethanol sedates the first half of the night and fragments the second. Whatever it does to the hangover, the sleep debt is its own cost.</td><td>II.5</td></tr>
+</tbody>
+</table></div>
+<div class="takeaway"><b>The hangover and the damage are decoupled, and that is the practical point.</b> If this paper's argument is right, how bad you feel on Sunday tracks a methanol pool and a folate drain. What the night costs you over decades tracks the acetaldehyde, the NADH and the endotoxin, which are set by <em>how much ethanol you oxidised</em>. Those are different quantities. A clean spirit, a good night's sleep and a strong folate status could give you a mild morning after a heavy night &mdash; and the damage would be unchanged. Feeling fine is not evidence of having got away with it.</div>
+<p>Which is also the honest frame for everything in II.7. The interventions there are aimed at the morning. Not one of them is known to reduce the long-term cost, and the only variable that reliably does is the amount. That is the subject of <a href="#part-v">Part&nbsp;V</a>, and it is the finding with the best evidence behind it in this entire paper.</p>
+
 </section>
 
 <!-- ============================ PART III ============================ -->
@@ -1541,6 +1642,7 @@ media (prefers-reduced-motion:no-preference){
 <li id="r105">Villani G, Greco M, Papa S, Attardi G. Low reserve of cytochrome c oxidase capacity in vivo in the respiratory chain of a variety of human cell types. <span class="j">J Biol Chem</span> 1998;273(48):31829&ndash;31836. PMID 9822650. <span class="note">Cultured human cell types, several tumour-derived, titrated with cyanide rather than formate. Whether the same headroom applies in liver or brain in a living person is an extrapolation, and mine.</span></li>
 <li id="r106">Eells JT, Henry MM, Summerfelt P, et al. Therapeutic photobiomodulation for methanol-induced retinal toxicity. <span class="j">Proc Natl Acad Sci U S A</span> 2003;100(6):3439&ndash;3444. PMID 12626762. <span class="note">Rats, poisoning doses, retina only. Cited as the sole attempt on this limb; it is not evidence that red light does anything for a hangover, which has never been tested.</span></li>
 <li id="r107">Hu Q, Li C, Zhang T, et al. Dihydromyricetin suppresses endothelial NLRP3 inflammasome activation and attenuates atherogenesis by promoting mitophagy. <span class="j">Lipids Health Dis</span> 2024;23(1):279. PMID 39227809. <span class="note">ApoE-deficient mice on a high-fat diet. Cited only as an example of what the DHM mitochondrial literature actually studies, which is not cytochrome c oxidase.</span></li>
+<li id="r108">Zhang R, Boakye D, Yang N, et al. Field synopsis of environmental and genetic risk factors of sporadic early-onset colorectal cancer and advanced adenoma. <span class="j">Cancer Epidemiol Biomarkers Prev</span> 2023;32(8):1048&ndash;1060. PMID 37220872. <span class="note">Meta-analysis of observational studies, early-onset disease specifically. Alcohol and folate are listed as separate factors in opposite directions; the paper does not test an interaction between them, and this one is not claimed.</span></li>
 </ol>
 </section>
 
@@ -1549,7 +1651,7 @@ media (prefers-reduced-motion:no-preference){
 </div>
 
 <footer class="end">
-  <p><b>A note on sourcing.</b> All 107 references were checked against their PubMed abstracts; 1&ndash;43 in the original session and 44&ndash;107 when Part&nbsp;II was added and extended in December&nbsp;2026. Reference 64 is an editorial with no abstract and is cited by title only. For the Part&nbsp;II studies on hangover anxiety, sleep, probiotics and ginger, only the abstracts were read. Not checked against full text: the AASLD guidance (ref 2), the funding of the tocotrienol trial (ref 40), and the participant numbers in the benfotiamine trial beyond the abstract. Uncited but standard: the ADH/ALDH/CYP2E1 pathway and the NADH shift; alcohol's diuretic effect through vasopressin; steatosis clearing within weeks of abstinence; the US acetaminophen liver warning; withdrawal seizures and delirium tremens; thiamine before glucose; liver-injury case reports for green tea extract, kava, niacin, ashwagandha and turmeric; vitamin A's added liver toxicity with alcohol; ~150&nbsp;mg choline per egg; 800&nbsp;IU natural vitamin E &asymp; 536&nbsp;mg. Spoon conversions for glycine and taurine powders are approximate. Uncited but standard in Part&nbsp;II: the competition between ethanol and methanol at ADH; formate inhibition of cytochrome c oxidase; the serine synthesis branch off 3-phosphoglycerate and the SHMT, MTHFR, methionine synthase and BHMT reactions; the glycine cleavage system consuming THF; that MTHFR is effectively one-way in the body and is inhibited by SAM, so 5-methyl-THF is the only trapped form; that methylene, methenyl and 10-formyl-THF interconvert through one reversible trifunctional enzyme; that ALDH1L1 is the cytosolic 10-formyl-THF dehydrogenase that releases CO<sub>2</sub> and regenerates THF; that dimethylglycine and sarcosine are broken down with THF as the carbon acceptor; fructose bypassing phosphofructokinase; betaine as trimethylglycine from beets and choline oxidation; that methanol itself is a mild intoxicant while formaldehyde and formate carry the toxicity; that folinic acid enters the pool through MTHFS into the methenyl and 10-formyl-THF branch and so does not require methionine synthase, which is mechanism-level inference rather than a measured clinical comparison; and the composition figures behind the glycine dose arithmetic (collagen about 22% glycine, two glycines per magnesium in magnesium glycinate). Romaine folate figures come from USDA Standard Reference and Foundation Foods, which disagree, and both are given. The J-curve note in II.7 is a position, not a cited result. Also uncited but standard in the hair-of-the-dog box: ethanol as a GABA-A potentiator and NMDA antagonist, the CAGE eye-opener item, and the first-order-kinetics point that a slower input gives a lower peak at the same total exposure. In II.5, the account that the nervous system adapts to ethanol and rebounds when it leaves is standard for dependent drinking and is presented as unproven for a single night; glycine as an NMDA co-agonist, magnesium as the physiological blocker of the NMDA channel, collagen being about 22% glycine, and lettuce containing roughly a gram of protein per 100&nbsp;g are standard figures that were not checked in this session. The budget arithmetic in II.6 relies on several standard constants that were not separately sourced: methanol's molecular weight of 32 and tetrahydrofolate's of about 445; total body folate on the order of 10 to 30&nbsp;mg, about half of it hepatic; methanol's density of 0.792&nbsp;g/mL, used to convert the beverage surveys from percent by volume into milligrams; US serving volumes of 1.5&nbsp;fl&nbsp;oz for a shot and 5&nbsp;fl&nbsp;oz for a glass of wine; an 80&nbsp;kg reference adult; that alcohol dehydrogenase, catalase and CYP2E1 all oxidise methanol to formaldehyde with no alternative branch; and that alcohol oxidase from methylotrophic yeast prefers methanol as a substrate. Every per-serving and per-night figure in II.6 is my own calculation from the cited concentrations, not a number any of those papers reports, and the 6 to 17% figure for non-oxidative clearance over an eight-hour block is derived from the cited 30 to 85 hour blocked half-life rather than measured. That forced fluids do not meaningfully accelerate methanol clearance is standard toxicology and was not separately sourced.</p>
+  <p><b>A note on sourcing.</b> All 108 references were checked against their PubMed abstracts; 1&ndash;43 in the original session and 44&ndash;108 when Part&nbsp;II was added and extended in December&nbsp;2026. Reference 64 is an editorial with no abstract and is cited by title only. For the Part&nbsp;II studies on hangover anxiety, sleep, probiotics and ginger, only the abstracts were read. Not checked against full text: the AASLD guidance (ref 2), the funding of the tocotrienol trial (ref 40), and the participant numbers in the benfotiamine trial beyond the abstract. Uncited but standard: the ADH/ALDH/CYP2E1 pathway and the NADH shift; alcohol's diuretic effect through vasopressin; steatosis clearing within weeks of abstinence; the US acetaminophen liver warning; withdrawal seizures and delirium tremens; thiamine before glucose; liver-injury case reports for green tea extract, kava, niacin, ashwagandha and turmeric; vitamin A's added liver toxicity with alcohol; ~150&nbsp;mg choline per egg; 800&nbsp;IU natural vitamin E &asymp; 536&nbsp;mg. Spoon conversions for glycine and taurine powders are approximate. Uncited but standard in Part&nbsp;II: the competition between ethanol and methanol at ADH; formate inhibition of cytochrome c oxidase; the serine synthesis branch off 3-phosphoglycerate and the SHMT, MTHFR, methionine synthase and BHMT reactions; the glycine cleavage system consuming THF; that MTHFR is effectively one-way in the body and is inhibited by SAM, so 5-methyl-THF is the only trapped form; that methylene, methenyl and 10-formyl-THF interconvert through one reversible trifunctional enzyme; that ALDH1L1 is the cytosolic 10-formyl-THF dehydrogenase that releases CO<sub>2</sub> and regenerates THF; that dimethylglycine and sarcosine are broken down with THF as the carbon acceptor; fructose bypassing phosphofructokinase; betaine as trimethylglycine from beets and choline oxidation; that methanol itself is a mild intoxicant while formaldehyde and formate carry the toxicity; that folinic acid enters the pool through MTHFS into the methenyl and 10-formyl-THF branch and so does not require methionine synthase, which is mechanism-level inference rather than a measured clinical comparison; and the composition figures behind the glycine dose arithmetic (collagen about 22% glycine, two glycines per magnesium in magnesium glycinate). Romaine folate figures come from USDA Standard Reference and Foundation Foods, which disagree, and both are given. The J-curve note in II.7 is a position, not a cited result. Also uncited but standard in the hair-of-the-dog box: ethanol as a GABA-A potentiator and NMDA antagonist, the CAGE eye-opener item, and the first-order-kinetics point that a slower input gives a lower peak at the same total exposure. In II.5, the account that the nervous system adapts to ethanol and rebounds when it leaves is standard for dependent drinking and is presented as unproven for a single night; glycine as an NMDA co-agonist, magnesium as the physiological blocker of the NMDA channel, collagen being about 22% glycine, and lettuce containing roughly a gram of protein per 100&nbsp;g are standard figures that were not checked in this session. The budget arithmetic in II.6 relies on several standard constants that were not separately sourced: methanol's molecular weight of 32 and tetrahydrofolate's of about 445; total body folate on the order of 10 to 30&nbsp;mg, about half of it hepatic; methanol's density of 0.792&nbsp;g/mL, used to convert the beverage surveys from percent by volume into milligrams; US serving volumes of 1.5&nbsp;fl&nbsp;oz for a shot and 5&nbsp;fl&nbsp;oz for a glass of wine; an 80&nbsp;kg reference adult; that alcohol dehydrogenase, catalase and CYP2E1 all oxidise methanol to formaldehyde with no alternative branch; and that alcohol oxidase from methylotrophic yeast prefers methanol as a substrate. Every per-serving and per-night figure in II.6 is my own calculation from the cited concentrations, not a number any of those papers reports, and the 6 to 17% figure for non-oxidative clearance over an eight-hour block is derived from the cited 30 to 85 hour blocked half-life rather than measured. That forced fluids do not meaningfully accelerate methanol clearance is standard toxicology and was not separately sourced.</p>
   <p>Related papers: <a href="metabolic-health.html">Metabolic Health</a> for the terrain framework, <a href="linoleic-acid.html">Linoleic Acid</a> for the seed-oil mechanism behind I.3, and <a href="statins.html">Statins &amp; LDL</a> for the nitrate pathway.</p>
 </footer>
 
