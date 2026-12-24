@@ -7,7 +7,7 @@
 <link rel="shortcut icon" href="images/favicon.ico" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600&family=Newsreader:ital,opsz,wght0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#1a1f1a;
@@ -237,7 +237,7 @@ sup.cite a:hover{text-decoration:underline;}
 .fig-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
 .fig-panel{border:1px solid var(--rule);background:var(--card);border-radius:4px;padding:8px;}
 .fig-cap{font-size:15px;color:var(--ink-soft);font-style:italic;margin-top:10px;line-height:1.5;}
-@media (max-width:560px){.fig-pair{grid-template-columns:1fr;}}
+media (max-width:560px){.fig-pair{grid-template-columns:1fr;}}
 .chain{
   font-family:'IBM Plex Mono',monospace;font-size:13.5px;line-height:1.75;
   background:var(--paper-deep);border-radius:4px;padding:16px 20px;margin:18px 0;
@@ -317,6 +317,10 @@ table.matrix td{
 }
 table.matrix td:first-child{color:var(--ink);width:34%;}
 table.matrix td:last-child{width:20%;}
+table.matrix.two td:first-child{width:26%;}
+table.matrix.two td:last-child{width:auto;}
+table.matrix.even td:first-child{width:18%;}
+table.matrix.even td:last-child{width:41%;}
 table.matrix td ul{margin:6px 0 0;padding-left:18px;}
 table.matrix tr.who td{
   background:var(--paper-deep);font-family:'IBM Plex Mono',monospace;font-size:11px;
@@ -327,7 +331,7 @@ table.matrix tr.who td{
 .yes{color:var(--moss-deep);}
 .mid{color:#7a5c14;}
 .no{color:var(--rust);}
-@media (max-width:640px){
+media (max-width:640px){
   table.matrix,table.matrix tbody,table.matrix tr,table.matrix td{display:block;width:100% !important;}
   table.matrix thead{display:none;}
   table.matrix tr{border-top:1px solid var(--rule);padding:6px 0;}
@@ -394,15 +398,15 @@ footer.end b{color:var(--moss);}
   border:1px solid var(--rule);border-radius:2px;padding:3px 8px;margin:3px 4px 3px 0;
 }
 
-@media (max-width:560px){
+media (max-width:560px){
   body{font-size:17.5px;}
   .wrap{padding:0 16px;}
   .byline{flex-direction:column;gap:6px;}
   .rung{grid-template-columns:1fr;}
 }
-@media (prefers-reduced-motion:no-preference){
+media (prefers-reduced-motion:no-preference){
   section{opacity:0;transform:translateY(12px);animation:rise .6s ease forwards;}
-  @keyframes rise{to{opacity:1;transform:none;}}
+  keyframes rise{to{opacity:1;transform:none;}}
 }
 
 /* ---- Publication status ---- */
@@ -437,7 +441,7 @@ footer.end b{color:var(--moss);}
 <header class="top">
   <p class="eyebrow">Working Paper &middot; Nutritional Biochemistry</p>
   <h1 class="title">Alcohol &amp; <em>Liver Recovery</em></h1>
-  <p class="sub">The liver recovers from drinking faster than almost any other organ. Liver stiffness drops measurably within a week of stopping. What decides the long-term outcome is how much you drink from here on, not which supplements you take. Coffee has the best human data of anything on the popular "protect your liver" lists, and most of the rest is mouse work or fatty-liver trials that don't involve alcohol.</p>
+  <p class="sub">The liver recovers from drinking faster than almost any other organ. Liver stiffness drops measurably within a week of stopping. What decides the long-term outcome is how much you drink from here on, not which supplements you take. Coffee has the best human data of anything on the popular "protect your liver" lists, and most of the rest is mouse work or fatty-liver trials that don't involve alcohol. On hangovers, the three causes everyone names have each failed in human testing, and the only mechanism whose timing fits is methanol turning to formate once the ethanol clears.</p>
   <div class="byline">
     <span><span class="status status-draft">Draft</span> v1</span>
     <span><b>Scope</b> how alcohol injures the liver, how fast it recovers, and a 12-item X list checked item by item</span>
@@ -450,25 +454,26 @@ footer.end b{color:var(--moss);}
   <div class="lbl">Abstract</div>
   <p style="margin-top:0;">Alcohol is broken down almost entirely in the liver, and the process does damage in three ways. It floods the cell with NADH, which shuts down fat burning and builds up fat. It makes acetaldehyde, which is toxic. And through CYP2E1 it generates oxidants. Alcohol also loosens the gut wall, so bacterial endotoxin reaches the liver and inflames it. Most people drinking more than about 40&nbsp;g a day (roughly three US drinks) get a fatty liver. Only some go on to inflammation, scarring and cirrhosis.<sup class="cite"><a href="#r1">1</a></sup> In animals, the fat eaten alongside the alcohol matters a lot: alcohol plus corn oil injures the liver, and alcohol plus saturated fat largely doesn't.<sup class="cite"><a href="#r3">3</a>,<a href="#r4">4</a></sup></p>
   <p>Recovery starts quickly. In heavy drinkers admitted for withdrawal, liver stiffness fell within seven days of stopping, and it kept falling over two months in those who stayed off alcohol. In those who relapsed it rose again.<sup class="cite"><a href="#r6">6</a>,<a href="#r7">7</a></sup> Over years, staying abstinent is one of the strongest predictors of survival, along with fibrosis stage. Once cirrhosis is present, even moderate drinking worsens outcomes.<sup class="cite"><a href="#r8">8</a>,<a href="#r9">9</a></sup></p>
-  <p style="margin-bottom:0;">Against that backdrop, this paper checks a 12-item "things that protect your liver" post by Ryan Ayala (@RyanJAyala, October 2026), founder of the lab-testing company Labify Health. The post cites nothing and links no products. Coffee and thiamine hold up. Milk thistle and vitamin E are the right ideas in the wrong form. Glycine, theanine, resveratrol, grapefruit and taurine rest on animal work, and in one 2026 mouse study high-dose taurine made alcohol injury worse. TUDCA has no alcohol data, and its parent drug failed in alcohol-related cirrhosis. The post leaves out the main factor, the drinking itself, along with choline, magnesium, the type of dietary fat, and the one supplement with a positive survival signal in alcoholic hepatitis (NAC).</p>
+  <p style="margin-bottom:0;">Against that backdrop, this paper checks a 12-item "things that protect your liver" post by Ryan Ayala (RyanJAyala, October 2026), founder of the lab-testing company Labify Health. The post cites nothing and links no products. Coffee and thiamine hold up. Milk thistle and vitamin E are the right ideas in the wrong form. Glycine, theanine, resveratrol, grapefruit and taurine rest on animal work, and in one 2026 mouse study high-dose taurine made alcohol injury worse. TUDCA has no alcohol data, and its parent drug failed in alcohol-related cirrhosis. The post leaves out the main factor, the drinking itself, along with choline, magnesium, the type of dietary fat, and the one supplement with a positive survival signal in alcoholic hepatitis (NAC).</p>
 </div>
 
 <div class="brief">
   <div class="lbl">The argument in brief</div>
-  <p class="sub">Five parts</p>
+  <p class="sub">Six parts</p>
   <ol class="spine">
     <li><span class="spine-part"><a href="#part-i">Part&nbsp;I</a></span>Alcohol damages the liver through <b>NADH overload, acetaldehyde, oxidants and gut endotoxin</b>. Most heavy drinkers get fatty liver, and only some progress. In animal models, linoleic-acid-rich fat makes the injury much worse.</li>
-    <li><span class="spine-part"><a href="#part-ii">Part&nbsp;II</a></span>Recovery is <b>fast and measurable</b>: liver stiffness falls in a week and keeps falling over months. How much you drink from here on drives long-term outcomes more than anything you take.</li>
-    <li><span class="spine-part"><a href="#part-iii">Part&nbsp;III</a></span><b>The 12 items, checked.</b> Coffee and thiamine hold. Milk thistle and vitamin E are right in principle but wrong in form or dose. Six items are animal-only, and TUDCA's closest human evidence is negative.</li>
-    <li><span class="spine-part"><a href="#part-iv">Part&nbsp;IV</a></span><b>What the list left out</b>: cutting the dose, choline, magnesium, the type of cooking fat, and NAC.</li>
-    <li><span class="spine-part"><a href="#part-v">Part&nbsp;V</a></span><b>What to do</b> after one night out, after a heavy stretch, and if you drink every day, including which labs to run and when.</li>
+    <li><span class="spine-part"><a href="#part-ii">Part&nbsp;II</a></span><b>The hangover.</b> Acetaldehyde, dehydration and inflammation are real damage but poor explanations of next-day symptoms. The one robust predictor is drinking more than your own usual amount. The methanol-to-formate model is the only one whose timing fits.</li>
+    <li><span class="spine-part"><a href="#part-iii">Part&nbsp;III</a></span>Recovery is <b>fast and measurable</b>: liver stiffness falls in a week and keeps falling over months. How much you drink from here on drives long-term outcomes more than anything you take.</li>
+    <li><span class="spine-part"><a href="#part-iv">Part&nbsp;IV</a></span><b>The 12 items, checked.</b> Coffee and thiamine hold. Milk thistle and vitamin E are right in principle but wrong in form or dose. Six items are animal-only, and TUDCA's closest human evidence is negative.</li>
+    <li><span class="spine-part"><a href="#part-v">Part&nbsp;V</a></span><b>What the list left out</b>: cutting the dose, choline, magnesium, the type of cooking fat, and NAC.</li>
+    <li><span class="spine-part"><a href="#part-vi">Part&nbsp;VI</a></span><b>What to do</b> after one night out, after a heavy stretch, and if you drink every day, including which labs to run and when.</li>
   </ol>
   <p class="bottom">The liver heals on its own when alcohol stops coming in. Supplements are a small adjustment on top of that, and none has been shown to offset continued heavy drinking.</p>
 </div>
 
 <div class="mech">
   <div class="mech-lbl">Reader's guide</div>
-  <p style="margin-top:0;">Part&nbsp;III is the item-by-item check and can be read on its own. Part&nbsp;V is the practical summary. Entries on this site for <a href="milkthistle.html">Milk Thistle</a>, <a href="dhm.html">DHM</a>, <a href="nac.html">NAC</a>, <a href="theanine.html">L-Theanine</a>, <a href="beetjuice.html">Beet Juice</a>, <a href="vitaminb1thiamine.html">Thiamine</a>, <a href="glycinecollagen.html">Glycine</a> and <a href="vitamine.html">Vitamin E</a> go deeper on single items.</p>
+  <p style="margin-top:0;">Part&nbsp;II is the hangover, rewritten in December 2026, and its deep dive in II.4 explains the folate biochemistry from scratch. Part&nbsp;IV is the item-by-item check and can be read on its own. Part&nbsp;VI is the practical summary. Entries on this site for <a href="milkthistle.html">Milk Thistle</a>, <a href="dhm.html">DHM</a>, <a href="nac.html">NAC</a>, <a href="theanine.html">L-Theanine</a>, <a href="beetjuice.html">Beet Juice</a>, <a href="vitaminb1thiamine.html">Thiamine</a>, <a href="glycinecollagen.html">Glycine</a> and <a href="vitamine.html">Vitamin E</a> go deeper on single items.</p>
   <p style="margin-bottom:0;">
     <span class="ev ev-strong">Strong</span>
     <span class="ev ev-mod">Moderate</span>
@@ -544,7 +549,7 @@ footer.end b{color:var(--moss);}
 <p class="evline"><span class="ev ev-strong">Strong</span><span class="txt">textbook biochemistry and decades of human and animal work.</span></p>
 
 <h3><span class="h3num">I.2</span>The spectrum, and who progresses</h3>
-<p>The stages run from fatty liver to steatohepatitis (fat plus inflammation) to fibrosis to cirrhosis, with cancer and acute alcoholic hepatitis branching off. <strong>Most people drinking more than 40&nbsp;g a day develop fatty liver</strong>, which is about three US standard drinks at 14&nbsp;g each, but only a subset progress further. Genes, sex, body weight and diet explain much of the difference.<sup class="cite"><a href="#r1">1</a></sup> Fatty liver is the reversible stage. Fibrosis can partly regress. Cirrhosis largely stays, but its outcome still depends on drinking (II.3).</p>
+<p>The stages run from fatty liver to steatohepatitis (fat plus inflammation) to fibrosis to cirrhosis, with cancer and acute alcoholic hepatitis branching off. <strong>Most people drinking more than 40&nbsp;g a day develop fatty liver</strong>, which is about three US standard drinks at 14&nbsp;g each, but only a subset progress further. Genes, sex, body weight and diet explain much of the difference.<sup class="cite"><a href="#r1">1</a></sup> Fatty liver is the reversible stage. Fibrosis can partly regress. Cirrhosis largely stays, but its outcome still depends on drinking (III.3).</p>
 <p>The trouble is that people can't tell which stage they're in. In an Austrian biopsy series, half the patients with "early", symptom-free alcohol liver disease already had severe fibrosis or cirrhosis (F3&ndash;4). Their 10-year mortality was 45%, against 0% for F0&ndash;2.<sup class="cite"><a href="#r8">8</a></sup></p>
 <p class="evline"><span class="ev ev-strong">Strong</span><span class="txt">for the spectrum and the dose threshold;</span> <span class="ev ev-mod">Moderate</span><span class="txt">for the hidden-fibrosis finding, which is one centre's biopsy series.</span></p>
 
@@ -561,14 +566,368 @@ footer.end b{color:var(--moss);}
 <section>
 <div class="part-head" id="part-ii">
   <div class="part-num">PART&nbsp;II</div>
+  <h2>The Hangover</h2>
+</div>
+
+<p>A healthy liver clears a night's alcohol within hours, so one night out is not a liver event. The hangover is something else, and the honest summary is that nobody has established what causes it. The three explanations everyone repeats &mdash; acetaldehyde, dehydration, inflammation &mdash; have each been tested in people and each has failed to explain the symptoms. This part separates <em>what alcohol does to you</em>, which is real and worth minimising, from <em>what makes you feel terrible the next day</em>, which is still unsettled. It then takes seriously the one mechanism whose timing actually fits.</p>
+
+<div class="mech">
+  <div class="mech-lbl">Why this part exists</div>
+  <p style="margin-top:0;">This section was rewritten in December 2026 after Chris Masterjohn published a hangover model built from a library of 514 hangover studies. The earlier version of this paper said the hangover was "mostly acetaldehyde, dehydration, poor sleep and inflammation." That sentence was the conventional account, it was uncited, and the human data are against it. The correction is his; the assessment of his own model below is mine.</p>
+</div>
+
+<h3><span class="h3num">II.1</span>Real damage, wrong explanation</h3>
+<p>Three things are true at once, and they get conflated. Acetaldehyde, the NADH shift and CYP2E1 oxidants are <strong>genuinely harmful</strong> &mdash; Part&nbsp;I is about exactly that damage, and it is cumulative. They are also <strong>poor explanations of the next-day symptoms</strong>. A mechanism can wreck you over twenty years without being the thing that makes your head hurt on Sunday.</p>
+
+<div class="table-wrap"><table class="matrix even">
+<thead><tr><th>Mechanism</th><th>Why it still matters long term</th><th>Why it fails as the hangover</th></tr></thead>
+<tbody>
+<tr>
+  <td><strong>Acetaldehyde</strong></td>
+  <td>Binds proteins and DNA, forms adducts, drives the inflammation and fibrosis of Part&nbsp;I. It is a Group&nbsp;1 carcinogen in the context of alcohol drinking, and the ALDH2-deficient (flushing) phenotype carries a much higher oesophageal cancer risk. Minimising it is worth doing on its own terms.</td>
+  <td>Ylikahri 1976 found no association between acetaldehyde levels and symptoms; van de Loo 2020 found the same.<sup class="cite"><a href="#r45">45</a>,<a href="#r48">48</a></sup> Red ginseng <em>raised</em> acetaldehyde and <em>cut</em> symptoms 34%.<sup class="cite"><a href="#r51">51</a></sup> The ALDH2 survey finding is self-reported expectation, not measured hangover, in people who drink less to begin with.<sup class="cite"><a href="#r50">50</a></sup></td>
+</tr>
+<tr>
+  <td><strong>Dehydration</strong></td>
+  <td>Alcohol suppresses vasopressin, so you lose pure water into urine. Serum sodium rises and potassium falls. For anyone on diuretics, in heat, or exercising, that is a real and occasionally dangerous electrolyte problem, separate from how they feel the next morning.</td>
+  <td>Total body water does not actually change.<sup class="cite"><a href="#r54">54</a></sup> Drinking extra water during the session does nothing for symptoms.<sup class="cite"><a href="#r55">55</a></sup> An electrolyte-plus-anti-inflammatory regimen did nothing.<sup class="cite"><a href="#r56">56</a></sup> A B-vitamin and electrolyte formulation did nothing.<sup class="cite"><a href="#r63">63</a></sup></td>
+</tr>
+<tr>
+  <td><strong>Inflammation</strong></td>
+  <td>Endotoxin crossing a loosened gut wall inflames Kupffer cells, and that route is the engine of progression from fatty liver to hepatitis (I.1). The dietary-fat finding in I.3 works through it.</td>
+  <td>The timing is wrong. Cytokines rise during the first few hours, while you are still drinking and still feel fine. The hangover starts as blood alcohol approaches zero and peaks hours later.<sup class="cite"><a href="#r48">48</a></sup></td>
+</tr>
+<tr>
+  <td><strong>Oxidative stress</strong></td>
+  <td>CYP2E1 induction and ROS leakage are central to alcohol liver injury, and they rise with the amount and regularity of drinking.</td>
+  <td>The markers do not line up. 8-isoprostane correlates with severity, but malondialdehyde correlates <em>negatively</em> and more strongly, and glutathione and superoxide dismutase not at all.<sup class="cite"><a href="#r48">48</a></sup> Two NAC trials were null.<sup class="cite"><a href="#r52">52</a>,<a href="#r53">53</a></sup></td>
+</tr>
+</tbody>
+</table></div>
+
+<div class="takeaway"><b>How to hold both:</b> treat acetaldehyde, oxidants and endotoxin as reasons to drink less and to drink with the right background diet, not as a to-do list for Sunday morning. Nothing in this section argues that alcohol is harmless. It argues that the hangover is a different question from the harm.</div>
+
+<p class="evline"><span class="ev ev-strong">Strong</span><span class="txt">that each mechanism causes real long-term damage;</span> <span class="ev ev-mod">Moderate</span><span class="txt">that none of them explains next-day symptoms, resting on small human trials and correlational work.</span></p>
+
+<div class="pushback">
+  <div class="pb-lbl">The trial that would settle acetaldehyde, and nobody has run it</div>
+  <p style="margin:0;">Disulfiram blocks ALDH2 and is given to alcoholics precisely to make drinking unbearable through acetaldehyde. If acetaldehyde causes hangovers, disulfiram should make them dramatically worse; if it does not, the hypothesis is finished. The proposal has been in print since 2020 and remains untested.<sup class="cite"><a href="#r49">49</a></sup> It is the cheap, decisive experiment in a field with none.</p>
+</div>
+
+<div class="flag">
+  <div class="flag-lbl">A note on the remedy literature</div>
+  <p style="margin:0;">The only systematic review found 21 placebo-controlled trials in 386 people. No two tested the same thing, and every efficacy result was graded very low quality. Clove extract, tolfenamic acid, pyritinol, <em>Hovenia</em> (the DHM plant), L-cysteine, red ginseng and Korean pear juice each had one positive study.<sup class="cite"><a href="#r10">10</a></sup> The L-cysteine paper is worth seeing up close, because it is the kind of single positive study that props up a supplement for a decade: it reported no group means for total hangover score, used one-tailed p-values, tripled its sample by counting drinking episodes rather than people, did not control for multiple comparisons or repeated measures, and still only explained 2.7% to 14.6% of symptom variance by dose.<sup class="cite"><a href="#r61">61</a></sup> None of the 12 items in the X post has a hangover trial. See <a href="dhm.html">DHM</a>, <a href="nac.html">NAC</a> and <a href="molecularhydrogen.html">Molecular Hydrogen</a> for the remedies covered on this site.</p>
+</div>
+
+<h3><span class="h3num">II.2</span>The one robust finding: more than you usually drink</h3>
+<p>Strip the mechanisms away and one result survives across the observational literature. Hangovers are not predicted by blood alcohol or by the absolute number of drinks. They are predicted by <strong>drinking more than your own usual amount</strong>, and the best real-time proxy is <strong>how drunk you feel</strong>.<sup class="cite"><a href="#r46">46</a>,<a href="#r47">47</a></sup></p>
+<p>The size of the gap is the striking part. Perceived drunkenness explains a large share of the variance in next-day severity; blood alcohol explains very little. How much someone <em>danced</em> explains nearly four times as much variance as their blood alcohol content, and still more than ten times less than perceived drunkenness.</p>
+<div class="takeaway"><b>Practical reading:</b> your baseline is the reference point. Two drinks is a heavy night for someone who normally has none, and four is unremarkable for someone who normally has three. The holiday problem is not the absolute dose; it is the step up from your own baseline.</div>
+<p class="evline"><span class="ev ev-mod">Moderate</span><span class="txt">consistent across observational studies, but observational, and "perceived drunkenness" is partly the same construct as feeling bad.</span></p>
+
+<h3><span class="h3num">II.3</span>The timing problem, and what methanol does about it</h3>
+<p>Every popular mechanism has the same flaw: it peaks while you are drinking, and the hangover does not. Symptoms begin as blood alcohol returns toward zero and are worst several hours after that. A cause must be something that <em>starts</em> when ethanol <em>leaves</em>. Methanol is the only candidate on the table with that shape.</p>
+
+<div class="fig">
+<svg viewBox="0 0 560 300" role="img" aria-label="Timeline over 24 hours. Ethanol rises during the drinking window and falls to zero by about hour eight. Inflammatory markers peak early, while blood alcohol is still high. Methanol accumulates while ethanol is present because ethanol blocks its breakdown. Formate rises only after ethanol has cleared, peaking in the middle of the hangover window.">
+<defs>
+<marker id="h1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3d453c"/></marker>
+</defs>
+<rect x="217" y="40" width="235" height="190" fill="rgba(168,86,47,.06)"/>
+<text x="334" y="56" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" letter-spacing="1.6" fill="#a8562f">HANGOVER WINDOW</text>
+<rect x="60" y="40" width="98" height="190" fill="rgba(61,106,122,.05)"/>
+<text x="109" y="56" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" letter-spacing="1.6" fill="#3d6a7a">DRINKING</text>
+<path d="M60,230 L530,230" stroke="#3d453c" stroke-width="1.2"/>
+<path d="M60,230 L60,40" stroke="#d9d4c4" stroke-width="1"/>
+<g font-family="IBM Plex Mono" font-size="10" fill="#3d453c" text-anchor="middle">
+<text x="60" y="248">0h</text><text x="158" y="248">5h</text><text x="217" y="248">8h</text><text x="295" y="248">12h</text><text x="373" y="248">16h</text><text x="530" y="248">24h</text>
+</g>
+<g stroke="#d9d4c4" stroke-width="1" stroke-dasharray="2 4">
+<path d="M158,230 L158,40"/><path d="M217,230 L217,40"/><path d="M295,230 L295,40"/><path d="M373,230 L373,40"/>
+</g>
+<path d="M60,226 C90,220 110,186 140,184 C175,182 200,214 230,226 L300,229" fill="none" stroke="#b78a2e" stroke-width="1.8" stroke-dasharray="4 3"/>
+<path d="M60,230 C100,230 110,120 158,118 C190,116 205,180 217,228 L230,230" fill="none" stroke="#3d6a7a" stroke-width="2.2"/>
+<path d="M60,215 C110,212 150,196 217,190 C250,186 300,206 360,222 L430,228" fill="none" stroke="#4a5d3a" stroke-width="2.2"/>
+<path d="M60,228 C150,228 195,226 217,222 C250,210 265,164 310,158 C360,151 420,196 470,222 L530,228" fill="none" stroke="#a8562f" stroke-width="2.4"/>
+<path d="M224,90 L218,120" stroke="#3d453c" stroke-width="1.2" marker-end="url(#h1a)"/>
+<text x="230" y="86" font-family="Newsreader" font-size="13" fill="#3d453c">ethanol gone &mdash; formate starts</text>
+<g font-family="IBM Plex Mono" font-size="10.5">
+<rect x="62" y="262" width="11" height="3" fill="#3d6a7a"/><text x="79" y="267" fill="#2c4f5c">ethanol</text>
+<rect x="142" y="262" width="11" height="3" fill="#4a5d3a"/><text x="159" y="267" fill="#33421f">methanol</text>
+<rect x="226" y="262" width="11" height="3" fill="#a8562f"/><text x="243" y="267" fill="#7d3d1c">formate</text>
+<rect x="306" y="262" width="11" height="3" fill="#b78a2e"/><text x="323" y="267" fill="#7a5c14">inflammatory markers</text>
+</g>
+<text x="60" y="288" font-family="Newsreader" font-size="12.5" font-style="italic" fill="#3d453c">Curve shapes are schematic, drawn to show relative timing, not measured concentrations.</text>
+</svg>
+<p class="fig-cap">The timing argument in one picture. Inflammation peaks while you still feel fine. Formate is the only curve that rises when the hangover does.</p>
+</div>
+
+<h4 class="deepdive-tag">Why methanol waits<span class="dd-skip">the competition at ADH</span></h4>
+<p>You are always carrying a little methanol. Some arrives in the drink, some comes from the background diet &mdash; fruit, vegetables, aspartame, anything with pectin &mdash; and some your own body makes. Normally you clear it continuously and never notice.</p>
+<p>Methanol and ethanol are broken down by the <strong>same enzyme</strong>, alcohol dehydrogenase, and ethanol binds it far more tightly. So while ethanol is in your system, methanol clearance nearly stops and methanol accumulates. This is not a speculative claim: it is the basis of a standard medical treatment. Ethanol is a recognised antidote for methanol poisoning, given precisely to occupy ADH and stop methanol being converted into something worse.<sup class="cite"><a href="#r60">60</a></sup></p>
+
+<div class="fig fig-wide">
+<svg viewBox="0 0 560 276" role="img" aria-label="Ethanol and methanol compete for the same enzyme, alcohol dehydrogenase. Ethanol binds more tightly and is processed to acetaldehyde then acetate. Methanol is held back while ethanol is present. Once ethanol clears, methanol is processed to formaldehyde then formate, which inhibits complex IV of the respiratory chain.">
+<defs>
+<marker id="h2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3d453c"/></marker>
+<marker id="h2r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a8562f"/></marker>
+</defs>
+<text x="12" y="16" font-family="IBM Plex Mono" font-size="9.5" fill="#3d453c">dashed = held up while ethanol is in the system</text>
+<rect x="192" y="86" width="106" height="88" rx="8" fill="rgba(183,138,46,.14)" stroke="#b78a2e"/>
+<text x="245" y="118" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" fill="#7a5c14">ADH</text>
+<text x="245" y="136" text-anchor="middle" font-family="Newsreader" font-size="12.5" font-style="italic" fill="#7a5c14">one enzyme,</text>
+<text x="245" y="152" text-anchor="middle" font-family="Newsreader" font-size="12.5" font-style="italic" fill="#7a5c14">two substrates</text>
+<g font-family="Newsreader" font-size="14.5" fill="#1a1f1a" text-anchor="middle">
+<rect x="12" y="62" width="92" height="32" rx="6" fill="#fffefb" stroke="#3d6a7a" stroke-width="1.6"/><text x="58" y="83">ethanol</text>
+<rect x="12" y="166" width="92" height="32" rx="6" fill="#fffefb" stroke="#4a5d3a"/><text x="58" y="187">methanol</text>
+<rect x="356" y="30" width="116" height="30" rx="6" fill="#fffefb" stroke="#d9d4c4"/><text x="414" y="50" font-size="13.5">acetaldehyde</text>
+<rect x="356" y="70" width="116" height="30" rx="6" fill="#fffefb" stroke="#d9d4c4"/><text x="414" y="90" font-size="13.5">acetate</text>
+<rect x="356" y="156" width="116" height="30" rx="6" fill="#fffefb" stroke="#d9d4c4"/><text x="414" y="176" font-size="13.5">formaldehyde</text>
+<rect x="356" y="196" width="116" height="30" rx="6" fill="#fffefb" stroke="#a8562f" stroke-width="1.8"/><text x="414" y="216" font-size="13.5">formate</text>
+</g>
+<path d="M104,76 C150,76 156,98 190,108" fill="none" stroke="#3d6a7a" stroke-width="2.4" marker-end="url(#h2a)"/>
+<text x="148" y="66" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#2c4f5c">binds tightly</text>
+<path d="M104,182 C150,182 156,162 190,152" fill="none" stroke="#4a5d3a" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#h2a)"/>
+<text x="148" y="202" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#33421f">waits its turn</text>
+<path d="M298,108 C322,108 330,56 352,48" fill="none" stroke="#3d453c" stroke-width="1.6" marker-end="url(#h2a)"/>
+<path d="M414,60 L414,68" stroke="#3d453c" stroke-width="1.4" marker-end="url(#h2a)"/>
+<path d="M298,152 C322,152 330,166 352,171" fill="none" stroke="#a8562f" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#h2r)"/>
+<text x="322" y="196" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#a8562f">only once</text>
+<text x="322" y="207" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#a8562f">ethanol clears</text>
+<path d="M414,186 L414,194" stroke="#a8562f" stroke-width="1.4" marker-end="url(#h2r)"/>
+<path d="M414,226 L414,240" stroke="#a8562f" stroke-width="1.8" marker-end="url(#h2r)"/>
+<rect x="286" y="244" width="256" height="26" rx="13" fill="rgba(168,86,47,.1)" stroke="#a8562f"/>
+<text x="414" y="261" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#a8562f">blocks COMPLEX IV of the respiratory chain</text>
+</svg>
+<p class="fig-cap">Ethanol and methanol queue for the same enzyme. Ethanol wins, so methanol piles up and is only converted once the ethanol has gone &mdash; which is when the hangover begins.</p>
+</div>
+
+<div class="mech">
+  <div class="mech-lbl">Wait &mdash; if ethanol blocks methanol breakdown, why is it an antidote?</div>
+  <p style="margin-top:0;">Because <strong>methanol itself is nearly harmless. The poison is what it turns into.</strong> Methanol is a mild intoxicant; formaldehyde and then formate are what cause the acidosis and the blindness. So blocking the conversion leaves the methanol sitting in the body in its safe form, and the patient stops getting worse.</p>
+  <p>This is the general principle behind "toxic metabolite" poisonings, and it is why the same approach is used for antifreeze (ethylene glycol). Fomepizole has largely replaced ethanol in hospitals because it inhibits ADH directly, with roughly a thousandfold greater affinity than the toxic alcohols and without making the patient drunk, hypoglycaemic and sedated on top of being poisoned.<sup class="cite"><a href="#r60">60</a></sup></p>
+  <p style="margin-bottom:0;"><strong>But blocking is only half the treatment</strong>, and this is the part that matters for hangovers. Unconverted methanol is cleared very slowly by the kidneys and lungs &mdash; with ADH blocked, the effective half-life is something like 30 to 85 hours. So hospitals add <strong>haemodialysis</strong> to physically remove the methanol and the formate already made.<sup class="cite"><a href="#r60">60</a></sup> The block buys time; dialysis is what finishes the job.</p>
+</div>
+
+<div class="takeaway"><b>Which is exactly the hangover's problem:</b> a night of drinking gives you the first half of the treatment and none of the second. You block the conversion for several hours, nothing removes the methanol meanwhile, and when the block lifts the whole accumulated load is converted at once &mdash; with no dialysis machine. The antidote buys time. Drinking buys time and then presents the bill.</div>
+
+<p>What methanol becomes is <strong>formate</strong>, and formate is a specific poison: it inhibits <strong>complex IV</strong> of the mitochondrial respiratory chain, the step where oxygen is finally consumed. That is why methanol poisoning destroys the optic nerve &mdash; the retina and optic nerve are unusually dependent on that step. Block complex IV broadly and modestly and you would get something that looks a great deal like a hangover: fatigue, headache, nausea, light and sound sensitivity, poor concentration, all without a fever and all self-resolving.</p>
+<div class="takeaway"><b>The claim, stated plainly:</b> a hangover is a temporary, low-grade episode of mitochondrial dysfunction caused by a bolus of formate released when ethanol finally stops blocking methanol metabolism.</div>
+
+<p>The supporting human data are thin but not absent. Methanol's elimination half-life during the hangover state has been measured specifically.<sup class="cite"><a href="#r57">57</a></sup> Of three studies relating methanol to symptoms, two found a correlation and one did not.<sup class="cite"><a href="#r58">58</a>,<a href="#r59">59</a>,<a href="#r60">60</a></sup></p>
+<p class="evline"><span class="ev ev-strong">Strong</span><span class="txt">that ethanol blocks methanol clearance and that formate inhibits complex IV, both of which are clinical toxicology;</span> <span class="ev ev-spec">Speculative</span><span class="txt">that this is what produces an ordinary hangover, which no one has tested.</span></p>
+
+<div class="pushback">
+  <div class="pb-lbl">What would have to be true, and isn't measured</div>
+  <p style="margin:0;">Nobody has measured blood formate in a hungover person and shown it tracks severity. Methanol poisoning causes a metabolic acidosis from formate at concentrations orders of magnitude above anything a night of drinking produces, and it is not obvious that the low end of that curve produces symptoms at all rather than nothing. One toxicology review describes tetrahydrofolate's contribution to formate elimination as a <em>minor</em> route.<sup class="cite"><a href="#r60">60</a></sup> The model is the best-shaped hypothesis in the field and remains a hypothesis.</p>
+</div>
+
+<h3><span class="h3num">II.4</span>The folate limb, explained</h3>
+<p>The second half of the model is about how fast you can clear formate once it appears, and this is where the biochemistry gets dense. It is worth unpacking, because every practical suggestion that follows depends on it.</p>
+
+<h4 class="deepdive-tag">What THF is<span class="dd-skip">start here</span></h4>
+<p><strong>THF is tetrahydrofolate</strong> &mdash; the active, working form of folate (vitamin B9). Folic acid in a supplement and folate in leaves are raw material; THF is the finished tool. Its job is to <strong>carry single carbon atoms</strong> around the cell: to make DNA bases, to recycle the amino acid homocysteine back into methionine, and &mdash; the part that matters here &mdash; to pick up formate and dispose of it.</p>
+<p>Think of THF as a fleet of delivery vans. There is a fixed number of them, and each one can only carry one package at a time. Whatever the vans are already carrying, they cannot carry formate. The fleet is also <em>small</em>: total body folate is on the order of milligrams, which is why the capacity to clear a one-carbon load is finite and can be saturated.</p>
+<p>Formate disposal works like this: formate attaches to THF to make 10-formyl-THF, and that is then oxidised to carbon dioxide and breathed out. No free THF, no disposal. This is not a fringe idea &mdash; it is why the American Academy of Clinical Toxicology recommends intravenous folinic acid as an adjunct in methanol poisoning, to push formate metabolism along.<sup class="cite"><a href="#r60">60</a></sup></p>
+
+<div class="fig">
+<svg viewBox="0 0 560 330" role="img" aria-label="The folate cycle. Tetrahydrofolate can either pick up formate and dispose of it as carbon dioxide, or be loaded by the serine to glycine reaction into methylene-THF, which MTHFR converts to methyl-THF. Methyl-THF is only released back to THF by methionine synthase, which acetaldehyde inhibits, creating the methyl trap. Betaine provides an alternative methyl route that bypasses folate, and glycine pushes the serine reaction backwards to release THF.">
+<defs>
+<marker id="h3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3d453c"/></marker>
+<marker id="h3r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a8562f"/></marker>
+<marker id="h3g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a5d3a"/></marker>
+</defs>
+
+<rect x="208" y="140" width="128" height="40" rx="8" fill="#fffefb" stroke="#33421f" stroke-width="2"/>
+<text x="272" y="159" text-anchor="middle" font-family="IBM Plex Mono" font-size="13" fill="#33421f">THF</text>
+<text x="272" y="173" text-anchor="middle" font-family="Newsreader" font-size="12" font-style="italic" fill="#3d453c">the free vans</text>
+
+<rect x="14" y="40" width="130" height="34" rx="6" fill="rgba(168,86,47,.1)" stroke="#a8562f" stroke-width="1.8"/>
+<text x="79" y="62" text-anchor="middle" font-family="Newsreader" font-size="14.5" fill="#7d3d1c">formate</text>
+<rect x="14" y="110" width="130" height="34" rx="6" fill="#fffefb" stroke="#d9d4c4"/>
+<text x="79" y="132" text-anchor="middle" font-family="Newsreader" font-size="14" fill="#1a1f1a">10-formyl-THF</text>
+<rect x="14" y="180" width="130" height="34" rx="6" fill="rgba(74,93,58,.12)" stroke="#4a5d3a"/>
+<text x="79" y="202" text-anchor="middle" font-family="Newsreader" font-size="14" fill="#33421f">CO&#8322; &middot; breathed out</text>
+<path d="M79,74 L79,106" stroke="#a8562f" stroke-width="1.8" marker-end="url(#h3r)"/>
+<path d="M79,144 L79,176" stroke="#4a5d3a" stroke-width="1.8" marker-end="url(#h3g)"/>
+<path d="M206,158 C180,158 160,140 146,128" fill="none" stroke="#3d453c" stroke-width="1.6" marker-end="url(#h3a)"/>
+<text x="176" y="106" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#3d453c">a van is</text>
+<text x="176" y="117" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#3d453c">needed here</text>
+
+<rect x="396" y="40" width="150" height="34" rx="6" fill="#fffefb" stroke="#d9d4c4"/>
+<text x="471" y="62" text-anchor="middle" font-family="Newsreader" font-size="14" fill="#1a1f1a">serine</text>
+<rect x="396" y="110" width="150" height="34" rx="6" fill="#fffefb" stroke="#d9d4c4"/>
+<text x="471" y="132" text-anchor="middle" font-family="Newsreader" font-size="14" fill="#1a1f1a">glycine</text>
+<path d="M471,74 L471,106" stroke="#3d453c" stroke-width="1.6" marker-end="url(#h3a)"/>
+<path d="M338,158 C370,158 392,146 404,138" fill="none" stroke="#3d453c" stroke-width="1.6" marker-end="url(#h3a)"/>
+<text x="366" y="104" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#3d453c">loads</text>
+<text x="366" y="115" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#3d453c">a van</text>
+<path d="M404,124 C392,112 372,180 338,176" fill="none" stroke="#4a5d3a" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#h3g)"/>
+<text x="396" y="196" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#33421f">extra glycine pushes it back</text>
+
+<rect x="208" y="232" width="128" height="34" rx="6" fill="#fffefb" stroke="#d9d4c4"/>
+<text x="272" y="254" text-anchor="middle" font-family="Newsreader" font-size="13.5" fill="#1a1f1a">methylene-THF</text>
+<rect x="208" y="288" width="128" height="34" rx="6" fill="rgba(61,69,60,.1)" stroke="#3d453c"/>
+<text x="272" y="310" text-anchor="middle" font-family="Newsreader" font-size="13.5" fill="#1a1f1a">methyl-THF</text>
+<path d="M404,138 C380,180 330,226 338,240" fill="none" stroke="#3d453c" stroke-width="0" />
+<path d="M272,180 L272,228" stroke="#3d453c" stroke-width="1.6" marker-end="url(#h3a)"/>
+<path d="M272,266 L272,284" stroke="#3d453c" stroke-width="1.6" marker-end="url(#h3a)"/>
+<text x="286" y="282" font-family="IBM Plex Mono" font-size="9.5" fill="#7a5c14">MTHFR</text>
+<path d="M208,305 C150,305 128,230 206,170" fill="none" stroke="#3d453c" stroke-width="1.6" marker-end="url(#h3a)"/>
+<text x="118" y="262" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#3d453c">methionine</text>
+<text x="118" y="274" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#3d453c">synthase</text>
+<path d="M150,296 L176,272" stroke="#a8562f" stroke-width="2.6"/>
+<path d="M176,296 L150,272" stroke="#a8562f" stroke-width="2.6"/>
+<text x="163" y="322" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#a8562f">acetaldehyde blocks</text>
+
+<rect x="372" y="246" width="174" height="60" rx="6" fill="rgba(61,106,122,.08)" stroke="#3d6a7a"/>
+<text x="459" y="266" text-anchor="middle" font-family="IBM Plex Mono" font-size="10.5" fill="#2c4f5c">BETAINE ROUTE</text>
+<text x="459" y="283" text-anchor="middle" font-family="Newsreader" font-size="12.5" fill="#1a1f1a">donates a methyl group</text>
+<text x="459" y="298" text-anchor="middle" font-family="Newsreader" font-size="12.5" fill="#1a1f1a">without using a van</text>
+<path d="M372,276 C356,276 348,306 338,306" fill="none" stroke="#3d6a7a" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#h3a)"/>
+<text x="470" y="322" text-anchor="middle" font-family="Newsreader" font-size="12" font-style="italic" fill="#3d453c">so the vans stay free</text>
+</svg>
+<p class="fig-cap">The folate cycle, with the two things alcohol does to it. Acetaldehyde blocks the exit from methyl-THF, so vans pile up loaded and unavailable &mdash; the "methyl trap." Glycine and betaine are two different ways of keeping vans free for formate.</p>
+</div>
+
+<h4 class="deepdive-tag">Where glucose comes in, and no, it isn't the Krebs cycle<span class="dd-skip">the serine branch</span></h4>
+<p>This is the step that confused me first, so to be explicit: <strong>serine synthesis is not part of the Krebs cycle</strong>. It is a side-branch off <em>glycolysis</em>, the earlier pathway that breaks glucose down to pyruvate. Krebs happens later and inside the mitochondria.</p>
+<p>Partway down glycolysis sits a molecule called 3-phosphoglycerate. Most of it continues to pyruvate. A fraction peels off through three enzymes into <strong>serine</strong>. Serine is then converted to <strong>glycine</strong>, and that conversion dumps its spare carbon onto a THF van. So: <em>more glucose through glycolysis &rarr; more serine made &rarr; more serine turned into glycine &rarr; more vans loaded &rarr; fewer vans free for formate.</em></p>
+
+<div class="fig">
+<svg viewBox="0 0 560 250" role="img" aria-label="Glucose enters glycolysis at the top and passes through 3-phosphoglycerate, where a side branch leads to serine and then glycine, loading a THF van. Fructose bypasses the main control step and enters at the triose stage, after which most of its carbon is pushed on to pyruvate and fat synthesis rather than up into the serine branch. The Krebs cycle is shown separately, downstream and inside the mitochondrion.">
+<defs>
+<marker id="h4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3d453c"/></marker>
+<marker id="h4g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b78a2e"/></marker>
+</defs>
+<g text-anchor="middle" font-family="Newsreader" font-size="14">
+<rect x="36" y="14" width="108" height="30" rx="6" fill="#fffefb" stroke="#3d6a7a" stroke-width="1.6"/><text x="90" y="34" fill="#1a1f1a">glucose</text>
+<rect x="36" y="70" width="108" height="30" rx="6" fill="#fffefb" stroke="#d9d4c4"/><text x="90" y="90" font-size="13" fill="#1a1f1a">triose phosphates</text>
+<rect x="30" y="126" width="120" height="30" rx="6" fill="#fffefb" stroke="#d9d4c4"/><text x="90" y="146" font-size="12.5" fill="#1a1f1a">3-phosphoglycerate</text>
+<rect x="36" y="182" width="108" height="30" rx="6" fill="#fffefb" stroke="#d9d4c4"/><text x="90" y="202" fill="#1a1f1a">pyruvate</text>
+<rect x="238" y="126" width="94" height="30" rx="6" fill="#fffefb" stroke="#d9d4c4"/><text x="285" y="146" fill="#1a1f1a">serine</text>
+<rect x="238" y="182" width="94" height="30" rx="6" fill="#fffefb" stroke="#d9d4c4"/><text x="285" y="202" fill="#1a1f1a">glycine</text>
+<rect x="386" y="14" width="146" height="30" rx="6" fill="#fffefb" stroke="#4a5d3a" stroke-width="1.6"/><text x="459" y="34" fill="#1a1f1a">fructose</text>
+<rect x="396" y="182" width="136" height="30" rx="6" fill="rgba(183,138,46,.14)" stroke="#b78a2e"/><text x="464" y="202" font-size="13" fill="#7a5c14">fat synthesis</text>
+</g>
+<g stroke="#3d453c" stroke-width="1.6" fill="none">
+<path d="M90,44 L90,66" marker-end="url(#h4a)"/>
+<path d="M90,100 L90,122" marker-end="url(#h4a)"/>
+<path d="M90,156 L90,178" marker-end="url(#h4a)"/>
+<path d="M150,141 L234,141" marker-end="url(#h4a)"/>
+<path d="M285,156 L285,178" marker-end="url(#h4a)"/>
+</g>
+<text x="192" y="133" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#3d453c">side branch</text>
+<path d="M332,197 C356,197 360,170 352,150" fill="none" stroke="#b78a2e" stroke-width="1.8" marker-end="url(#h4g)"/>
+<text x="378" y="150" font-family="IBM Plex Mono" font-size="9.5" fill="#7a5c14">loads a THF van</text>
+<path d="M386,29 C300,29 240,52 148,82" fill="none" stroke="#4a5d3a" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#h4a)"/>
+<text x="270" y="64" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#33421f">skips the control step, floods in here</text>
+<path d="M144,197 C240,230 360,218 420,214" fill="none" stroke="#b78a2e" stroke-width="0"/>
+<path d="M459,44 C459,120 464,160 464,178" fill="none" stroke="#b78a2e" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#h4g)"/>
+<text x="492" y="112" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#7a5c14">most carbon</text>
+<text x="492" y="124" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#7a5c14">goes this way</text>
+<rect x="30" y="224" width="200" height="22" rx="11" fill="rgba(61,69,60,.08)" stroke="#d9d4c4"/>
+<text x="130" y="239" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" fill="#3d453c">Krebs cycle starts after this</text>
+</svg>
+<p class="fig-cap">Serine branches off glycolysis at 3-phosphoglycerate, well before the Krebs cycle. Fructose skips glycolysis's main control step and floods in at the triose stage, just upstream of the branch. Its carbon still passes the branch point, which is why the claim that it spares THF is an argument about flux, not about position &mdash; and the weakest link in the model.</p>
+</div>
+
+<h4 class="deepdive-tag">Fructose, and why the sugar argument is the weak part<span class="dd-skip">be sceptical here</span></h4>
+<p>Fructose is handled differently from glucose. It is phosphorylated by a dedicated enzyme and split by a dedicated aldolase, which together <strong>bypass phosphofructokinase</strong> &mdash; the gatekeeper step that paces glycolysis. Nothing paces fructose, so it arrives in the cell as a surge of three-carbon fragments, and the liver pushes most of that carbon on to pyruvate, acetyl-CoA and new fat.</p>
+<p>Masterjohn's argument is that this surge therefore does <em>not</em> feed the serine branch: the first enzyme of serine synthesis needs NAD<sup>+</sup>, which alcohol has already depleted, and fructose carbon is preferentially committed to fat instead. So glucose would load THF vans while fructose would not.</p>
+<div class="flag">
+  <div class="flag-lbl">Two problems with this limb</div>
+  <p style="margin:0 0 8px;"><strong>First, it rests on a null result.</strong> The original finding is Ylikahri 1976: 1&nbsp;g of glucose per kg of bodyweight with the alcohol made hangovers <em>worse</em>, but the effect was borderline and <strong>reported as not statistically significant</strong>; the same amount of fructose did nothing either way.<sup class="cite"><a href="#r45">45</a></sup> Building a mechanism on a non-significant difference in a 1976 study is thin, and the author of the model says so before doing it.</p>
+  <p style="margin:0;"><strong>Second, the NAD<sup>+</sup> argument cuts both ways.</strong> If a shortage of NAD<sup>+</sup> blocks serine synthesis from fructose, it should block serine synthesis from glucose too &mdash; ethanol is what depleted the NAD<sup>+</sup> in the first place, and it did so regardless of which sugar came with it. Fructose carbon also passes through 3-phosphoglycerate on its way to pyruvate, so it is not excluded from the branch point by position. The glucose-versus-fructose distinction is the least secure part of the whole model.</p>
+</div>
+
+<h4 class="deepdive-tag">What betaine is, and what "sparing THF" means<span class="dd-skip">the supplement logic</span></h4>
+<p><strong>Betaine is trimethylglycine (TMG)</strong>: a glycine molecule with three methyl groups attached. You eat it in beets, spinach, quinoa and wheat germ, and your body also makes it by oxidising choline &mdash; which is the link to the choline section in V.2.</p>
+<p>Its relevance is that it is an <strong>alternative methyl donor</strong>. One of THF's main jobs is handing a methyl group to homocysteine to regenerate methionine; that reaction runs through methionine synthase, and it is the only exit from methyl-THF. Acetaldehyde inhibits methionine synthase. When that exit is blocked, folate accumulates stuck in the methyl-THF form &mdash; the classic <strong>methyl trap</strong> &mdash; and those vans are loaded and useless.</p>
+<p>Betaine lets a second enzyme do the same job without folate at all. Supply betaine and homocysteine gets re-methylated through that route instead, raising methionine and S-adenosylmethionine (SAM); SAM in turn inhibits MTHFR, the enzyme that commits methylene-THF to methyl-THF. The net effect is that fewer vans get loaded and sent into the trap. <strong>"Sparing THF" just means keeping vans empty and available for formate.</strong></p>
+<p>This is not a fringe compound in alcohol research: betaine has been studied in alcoholic liver disease for exactly this methyl-donor reason, and in mice it attenuated ethanol-induced steatosis and changes to the mitochondrial respiratory chain.<sup class="cite"><a href="#r62">62</a></sup> But <strong>nobody has tested betaine against a hangover</strong>.</p>
+
+<h4 class="deepdive-tag">Glycine &mdash; including what you already take<span class="dd-skip">dosing reality</span></h4>
+<p>Glycine works on the other end. The serine-to-glycine reaction is reversible. If glycine is abundant, the reaction runs <em>backwards</em>: glycine plus a loaded van gives serine plus an <strong>empty</strong> van. Supplying glycine therefore unloads vans rather than loading them.</p>
+<p>The catch, which the model states against itself, is that glycine is broken down in the mitochondria by the glycine cleavage system, and <em>that</em> reaction consumes THF. So glycine frees vans in the cytosol and occupies them in the mitochondria. Which effect dominates in a hungover human is unknown.</p>
+<div class="mech">
+  <div class="mech-lbl">How much glycine you are actually getting</div>
+  <p style="margin-top:0;">The suggested range is 3&ndash;20&nbsp;g, which is a lot more than the usual sources deliver. Rough arithmetic for the ones in regular use here:</p>
+  <ul style="margin:8px 0 10px;">
+    <li><strong>Magnesium glycinate</strong>, 200&ndash;400&nbsp;mg elemental magnesium &rarr; roughly <strong>1&ndash;2&frac12;&nbsp;g</strong> glycine. Real, but the bottom of the range.</li>
+    <li><strong>Collagen peptides</strong>, 1 tbsp (about 10&nbsp;g powder) &rarr; roughly <strong>2&nbsp;g</strong> glycine. Collagen is about 22% glycine by weight.</li>
+    <li><strong>Bone broth</strong>, 1 cup &rarr; roughly <strong>1&ndash;2&nbsp;g</strong>, varying enormously with how it was made. A thin commercial broth may have a fraction of that.</li>
+    <li><strong>Glycine powder</strong>, &frac34;&nbsp;tsp (about 3&nbsp;g) &rarr; <strong>3&nbsp;g</strong>, and it is sweet, so it mixes into anything.</li>
+    <li><strong>Sardine bones</strong> are mostly calcium. The glycine in a tin is in the skin and connective tissue, and it is not much.</li>
+  </ul>
+  <p style="margin-bottom:0;">A tablespoon of collagen plus the usual magnesium glycinate lands around 3&ndash;4&nbsp;g, which reaches the low end. Hitting the middle of the range means powder.</p>
+</div>
+
+<h4 class="deepdive-tag">Romaine juice, and the form of folate<span class="dd-skip">the morning-after idea</span></h4>
+<p>The logic of juicing romaine is simply <strong>a large dose of food folate</strong>: more vans in the fleet. Romaine is a reasonably folate-dense leaf, though the number depends on which USDA dataset you use &mdash; the older Standard Reference entry gives about 135&nbsp;&micro;g per 100&nbsp;g, and newer Foundation Foods data give closer to 50. Juicing a whole head concentrates several servings into one glass, so even at the low figure it is a few hundred micrograms. It also carries nitrate and potassium, which is the <a href="beetjuice.html">Beet Juice</a> story rather than this one.</p>
+<div class="flag">
+  <div class="flag-lbl">The form problem nobody mentions</div>
+  <p style="margin:0 0 10px;">Most folate in leaves is already <strong>5-methyl-THF</strong> &mdash; a loaded van. To become a free van it has to pass through methionine synthase, the very enzyme acetaldehyde inhibits. So greens may deliver folate straight into the trap you are trying to escape. The same objection applies, more sharply, to a <strong>5-MTHF supplement</strong> (Metafolin, L-methylfolate): it is the single most trapped form there is.</p>
+  <p style="margin:0;">The form that sidesteps this is <strong>folinic acid</strong> (5-formyl-THF, calcium folinate, leucovorin). It enters the cycle through a different door &mdash; converted to methenyl-THF and then 10-formyl-THF, the branch that actually handles formate &mdash; without needing methionine synthase at all. And folinic acid, not folic acid and not greens, is what clinical toxicology gives alongside fomepizole to push formate metabolism along.<sup class="cite"><a href="#r60">60</a></sup> If this model is right, folinic acid is the logical acute intervention. Nobody has tested it against a hangover.</p>
+</div>
+
+<div class="table-wrap"><table class="matrix two">
+<thead><tr><th>Folate form</th><th>How it enters the pool, and what it's for</th></tr></thead>
+<tbody>
+<tr>
+  <td><strong>Food folate</strong><br>greens, liver, legumes</td>
+  <td><strong>The daily base.</strong> Largely 5-methyl-THF by the time it reaches the blood, so it still needs methionine synthase and B12 to unload. Good folate status built up over weeks is the part of this model with the least to argue about.</td>
+</tr>
+<tr>
+  <td><strong>L-5-MTHF</strong><br>Metafolin, methylfolate</td>
+  <td><strong>Keep it for daily status.</strong> It is already 5-methyl-THF, which skips MTHFR &mdash; the whole point of it, and the right call with an MTHFR variant or to avoid unmetabolised folic acid. But that also places it <em>downstream</em> of the blockage, not upstream: it is the most trapped form there is. Good supplement, wrong tool for this particular job.</td>
+</tr>
+<tr>
+  <td><strong>Folic acid</strong><br>synthetic</td>
+  <td><strong>Worst of the four here.</strong> Must be reduced by DHFR, which is slow in humans; above roughly 200&ndash;400&nbsp;mcg at once, unmetabolised folic acid appears in the blood. It is also the form that masks the anaemia of B12 deficiency while nerve damage continues.</td>
+</tr>
+<tr>
+  <td><strong>Folinic acid</strong><br>5-formyl-THF, calcium folinate, leucovorin</td>
+  <td><strong>The form the model implies.</strong> It enters through a different door &mdash; converted to methenyl-THF and then into the 10-formyl-THF branch, the side that actually handles formate &mdash; without needing methionine synthase at all. This is the folate clinical toxicology gives for formate. Entirely untested against a hangover. <span class="ev ev-spec" style="margin-left:4px;">Speculative</span></td>
+</tr>
+</tbody>
+</table></div>
+
+<div class="takeaway"><b>Don't forget B12.</b> Methionine synthase, the enzyme acetaldehyde inhibits and the only exit from 5-methyl-THF, is <em>B12-dependent</em>. If B12 status is poor you have a second block on the same door, and heavy drinking impairs B12 too. Anyone leaning on 5-MTHF should have B12 covered or the methylfolate has nowhere to go. See <a href="vitaminb9folate.html">Folate</a> and <a href="vitaminb12cobalamin.html">B12</a>.</div>
+
+<h3><span class="h3num">II.5</span>What to try, and how much to trust it</h3>
+<p>Everything below II.2 is mechanism rather than evidence. Graded honestly:</p>
+<ol>
+  <li><strong>Don't drink much more than you usually do.</strong> This is the only item with real support, and it dwarfs everything else. <span class="ev ev-mod" style="margin-left:4px;">Moderate</span></li>
+  <li><strong>Keep folate status good in advance</strong> &mdash; leafy greens, liver, legumes, and L-5-MTHF if you supplement &mdash; which is worth doing for unrelated reasons anyway, and is the part of the model least dependent on the model being right. Keep B12 covered alongside it. <span class="ev ev-inf">Inferred</span></li>
+  <li><strong>Folinic acid</strong> is the form the acute argument actually points to, rather than methylfolate, for the reasons in II.4. Pure extrapolation from toxicology; no hangover data at all. <span class="ev ev-spec">Speculative</span></li>
+  <li><strong>Clear spirits over dark spirits and fruit-based ones.</strong> Fruit spirits, tequila, port and vermouth are the methanol-heavy end; vodka and dry gin the clean end. Note that the bourbon-versus-vodka trial this rests on failed its own blinding badly &mdash; 84% of people identified the placebo, and 83.7% identified bourbon against 38.5% for vodka &mdash; and the adjusted difference is small.<sup class="cite"><a href="#r44">44</a></sup> <span class="ev ev-cont">Contested</span></li>
+  <li><strong>Glycine</strong>, 3&nbsp;g or more, which is already in the routine here through magnesium glycinate and collagen. Harmless, plausible, untested against hangover, and with a mitochondrial downside in theory. <span class="ev ev-spec">Speculative</span></li>
+  <li><strong>Betaine (TMG)</strong>, 1&ndash;3&nbsp;g. Coherent biochemistry, real alcohol-liver literature, zero hangover data. <span class="ev ev-spec">Speculative</span></li>
+  <li><strong>Water with salt</strong> if drinking leaves you with a pounding heart at night. The trials say added water does nothing, and this is one person's repeatable experience, probably acting on the nervous system rather than on hydration. See <a href="sodium.html">Sodium</a>. <span class="ev ev-spec">Speculative</span></li>
+  <li><strong>Skip the carbohydrate argument.</strong> "Avoid carbs while drinking, prefer agave to sugar" rests on a non-significant 1976 result, and food in the stomach slowing absorption is better supported than the sugar distinction. <span class="ev ev-spec">Speculative</span></li>
+</ol>
+
+<div class="pushback">
+  <div class="pb-lbl">One claim not to carry over</div>
+  <p style="margin:0;">The same article opens by saying people are healthiest at 10&ndash;15 drinks a month. That is the alcohol J-curve, and it is largely an artefact: the abstainer reference group is contaminated by former drinkers and the already sick. Meta-analyses that use occasional drinkers as the reference flatten it. Alcohol is also one of the few exposures where genetic evidence is unusually clean &mdash; ALDH2 variants in East Asian cohorts act as a natural experiment &mdash; and it points away from benefit. This paper makes no J-curve claim and should not start.</p>
+</div>
+
+<div class="takeaway"><b>Where this leaves the hangover:</b> the formate model is the only proposal whose timing matches the symptoms, its two end-pieces are solid clinical toxicology, and its middle is unmeasured. It deserves a trial, not a protocol. Meanwhile the one thing that reliably works is the boring one, and it is the same answer as the rest of this paper: less.</div>
+</section>
+
+<!-- ============================ PART III ============================ -->
+<section>
+<div class="part-head" id="part-iii">
+  <div class="part-num">PART&nbsp;III</div>
   <h2>How Fast the Liver Recovers</h2>
 </div>
 
-<h3><span class="h3num">II.1</span>After one night</h3>
-<p>A healthy liver clears a night's alcohol within hours. The hangover is mostly acetaldehyde, dehydration (alcohol blocks the hormone that holds water), poor sleep and inflammation, not liver damage. The only systematic review of hangover remedies found 21 placebo-controlled trials in 386 people. No two trials tested the same thing, and every efficacy result was rated very low quality. Clove extract, tolfenamic acid, pyritinol, <em>Hovenia</em> (the DHM plant), L-cysteine, red ginseng and Korean pear juice each had one positive study.<sup class="cite"><a href="#r10">10</a></sup> None of the 12 items in the X post has a hangover trial. See <a href="dhm.html">DHM</a> and <a href="molecularhydrogen.html">Molecular Hydrogen</a> for the two remedies covered on this site.</p>
-<p class="evline"><span class="ev ev-strong">Strong</span><span class="txt">that one night isn't a liver event for a healthy liver;</span> <span class="ev ev-spec">Speculative</span><span class="txt">for any specific hangover remedy.</span></p>
+<h3><span class="h3num">III.1</span>After one night</h3>
+<p>A healthy liver clears a night's alcohol within hours, and for a healthy liver one night is not a damage event at all &mdash; no measurable change in enzymes, stiffness or fat. What you feel the next day is covered in <a href="#part-ii">Part&nbsp;II</a>, and on the current evidence it is not your liver complaining.</p>
+<p class="evline"><span class="ev ev-strong">Strong</span><span class="txt">that one night isn't a liver event for a healthy liver.</span></p>
 
-<h3><span class="h3num">II.2</span>After a heavy stretch: weeks</h3>
+<h3><span class="h3num">III.2</span>After a heavy stretch: weeks</h3>
 <p>Two French studies used FibroScan (an ultrasound measure of liver stiffness) on heavy drinkers admitted for withdrawal.</p>
 <ul>
   <li><strong>Trabut 2012</strong> (Paris, 137 patients, median 150&nbsp;g alcohol a day): median stiffness fell from 7.2 to 6.1&nbsp;kPa in <strong>seven days</strong>. It dropped significantly in 45% of patients, and in 23% the estimated fibrosis stage went down a level. A week is too short for scar tissue to dissolve, so much of the "stiffness" was inflammation.<sup class="cite"><a href="#r6">6</a></sup></li>
@@ -578,15 +937,15 @@ footer.end b{color:var(--moss);}
 <p class="evline"><span class="ev ev-mod">Moderate</span><span class="txt">two prospective cohorts, consistent direction, short follow-up.</span></p>
 <div class="takeaway"><b>Practical point:</b> a FibroScan done while someone is still drinking heavily overstates fibrosis. Re-measure after at least a week off, and preferably a month.</div>
 
-<h3><span class="h3num">II.3</span>Over years: the dose is the treatment</h3>
+<h3><span class="h3num">III.3</span>Over years: the dose is the treatment</h3>
 <p>In the Austrian biopsy cohort, staying abstinent predicted survival at both early and advanced stages.<sup class="cite"><a href="#r8">8</a></sup> In the French CIRRAL cohort (650 people with compensated alcohol-related cirrhosis), drinking during follow-up worsened survival in a dose-dependent way. The authors concluded that no amount of alcohol is safe once cirrhosis has developed. A third of people who had stopped had started again within five years.<sup class="cite"><a href="#r9">9</a></sup> The AASLD and Nature Reviews summaries agree that abstinence is the best treatment at every stage of alcohol liver disease.<sup class="cite"><a href="#r1">1</a>,<a href="#r2">2</a></sup></p>
 <p class="evline"><span class="ev ev-strong">Strong</span><span class="txt">observational, but large, consistent and dose-dependent, and no trial is ethically possible.</span></p>
 </section>
 
-<!-- ============================ PART III ============================ -->
+<!-- ============================ PART IV ============================ -->
 <section>
-<div class="part-head" id="part-iii">
-  <div class="part-num">PART&nbsp;III</div>
+<div class="part-head" id="part-iv">
+  <div class="part-num">PART&nbsp;IV</div>
   <h2>The 12 Items, Checked</h2>
 </div>
 
@@ -595,7 +954,7 @@ footer.end b{color:var(--moss);}
 <div class="table-wrap"><table class="matrix">
 <thead><tr><th>Claim</th><th>What the literature shows</th><th>Holds?</th></tr></thead>
 <tbody>
-<tr class="who"><td colspan="3">Ryan Ayala (@RyanJAyala) &middot; October 2026</td></tr>
+<tr class="who"><td colspan="3">Ryan Ayala (RyanJAyala) &middot; October 2026</td></tr>
 <tr>
   <td><strong>Thiamine (B1)</strong></td>
   <td>Chronic drinking causes thiamine deficiency three ways: less in the diet, less absorbed from the gut, and less used in the cells. The damage is to the <em>brain</em> (Wernicke&ndash;Korsakoff).<sup class="cite"><a href="#r11">11</a></sup> UK guidance is to give B vitamins by injection at the outset to heavy drinkers with a poor diet.<sup class="cite"><a href="#r12">12</a></sup> Oral thiamine reaches high blood levels at high doses because it's absorbed by passive diffusion as well as by transporters.<sup class="cite"><a href="#r13">13</a></sup> In a 24-week trial of 600&nbsp;mg benfotiamine in 120 actively drinking alcohol-dependent people, women cut their drinking more than on placebo (N=21 women).<sup class="cite"><a href="#r14">14</a></sup> See <a href="vitaminb1thiamine.html">Thiamine</a>.</td>
@@ -659,7 +1018,7 @@ footer.end b{color:var(--moss);}
 </tbody>
 </table></div>
 
-<h3><span class="h3num">III.1</span>Ranked</h3>
+<h3><span class="h3num">IV.1</span>Ranked</h3>
 <div class="ladder">
   <div class="rung"><div class="rung-lbl r1">Best supported<small>human, alcohol-relevant</small></div><div class="rung-body"><p><strong>Coffee</strong> (large cohorts, includes alcoholic cirrhosis). <strong>Thiamine</strong> (real deficiency in drinkers; protects the brain).</p></div></div>
   <div class="rung"><div class="rung-lbl r2">Human trials, mixed<small>alcohol-relevant</small></div><div class="rung-body"><p><strong>Milk thistle</strong>: one positive and one null trial in alcoholic cirrhosis; Cochrane unconvinced. Standardised extract, not tea.</p></div></div>
@@ -670,52 +1029,53 @@ footer.end b{color:var(--moss);}
 
 <div class="pushback">
   <div class="pb-lbl">Pushback: this is a list for someone who keeps drinking</div>
-  <p style="margin:0;">Not one of the 12 items mentions drinking less. Every human study in Part&nbsp;II says that's what decides the outcome. A reply under the post (@primal_edge) did better without any supplements: enough protein, eggs for choline, collagen for glycine, meat and seafood for taurine, avoid excess alcohol, keep insulin sensitivity, sleep, and "give your liver fewer problems instead of endlessly searching for another detox." To be fair to the post, it doesn't sell anything, and its two most expensive-sounding items (TUDCA, resveratrol) are the ones with the weakest human data. That pattern is common: supplement lists put mechanism and novelty ahead of the outcome data.</p>
+  <p style="margin:0;">Not one of the 12 items mentions drinking less. Every human study in Part&nbsp;III says that's what decides the outcome. A reply under the post (primal_edge) did better without any supplements: enough protein, eggs for choline, collagen for glycine, meat and seafood for taurine, avoid excess alcohol, keep insulin sensitivity, sleep, and "give your liver fewer problems instead of endlessly searching for another detox." To be fair to the post, it doesn't sell anything, and its two most expensive-sounding items (TUDCA, resveratrol) are the ones with the weakest human data. That pattern is common: supplement lists put mechanism and novelty ahead of the outcome data.</p>
 </div>
-</section>
-
-<!-- ============================ PART IV ============================ -->
-<section>
-<div class="part-head" id="part-iv">
-  <div class="part-num">PART&nbsp;IV</div>
-  <h2>What the List Left Out</h2>
-</div>
-
-<h3><span class="h3num">IV.1</span>NAC</h3>
-<p>One reply asked "NAC?" It's the omission with the best data. In a French trial of 174 people with <em>severe</em> alcoholic hepatitis, adding 5 days of IV NAC to prednisolone cut 1-month mortality from 24% to 8%, and deaths from kidney failure caused by the liver (hepatorenal syndrome) and infections fell too. But 6-month mortality, the primary endpoint, missed significance (27% vs 38%, p=0.07).<sup class="cite"><a href="#r43">43</a></sup> That's a hospital drug regimen. For an outpatient drinker, NAC's case is the glutathione logic covered in the <a href="nac.html">NAC</a> and <a href="glutathione.html">Glutathione</a> entries, with no oral trial in alcohol-related liver disease.</p>
-<p class="evline"><span class="ev ev-mod">Moderate</span><span class="txt">for IV NAC in severe alcoholic hepatitis;</span> <span class="ev ev-inf">Inferred</span><span class="txt">for oral NAC in ordinary drinkers.</span></p>
-
-<h3><span class="h3num">IV.2</span>Choline</h3>
-<p>Choline is needed to export fat from the liver as VLDL. In a UNC depletion study, 77% of men and 80% of postmenopausal women on a choline-free diet developed fatty liver or muscle damage within weeks. Six men did so even at the official Adequate Intake.<sup class="cite"><a href="#r42">42</a></sup> Eggs (about 150&nbsp;mg each) and beef liver are the dense sources. A drinker eating chicken breast and protein shakes may be short.</p>
-<p class="evline"><span class="ev ev-strong">Strong</span><span class="txt">that choline deficiency causes fatty liver in people;</span> <span class="ev ev-inf">Inferred</span><span class="txt">that it adds to alcohol's effect.</span></p>
-
-<h3><span class="h3num">IV.3</span>Magnesium and the other micronutrients</h3>
-<p>A 2022 Glasgow review of 46 studies found observational evidence that magnesium deficiency speeds alcohol liver injury, and weak or negative evidence for folate, vitamin D, zinc and selenium. It supports supplementing only when someone is actually deficient.<sup class="cite"><a href="#r5">5</a></sup> Heavy drinkers lose magnesium in their urine, and serum levels miss tissue deficiency. See <a href="magnesium.html">Magnesium</a>.</p>
-<p class="evline"><span class="ev ev-mod">Moderate</span><span class="txt">observational.</span></p>
-
-<h3><span class="h3num">IV.4</span>The cooking fat</h3>
-<p>Covered in <a href="#part-i">I.3</a>. It's left out of every supplement list because nobody sells it.</p>
 </section>
 
 <!-- ============================ PART V ============================ -->
 <section>
 <div class="part-head" id="part-v">
   <div class="part-num">PART&nbsp;V</div>
+  <h2>What the List Left Out</h2>
+</div>
+
+<h3><span class="h3num">V.1</span>NAC</h3>
+<p>One reply asked "NAC?" It's the omission with the best data. In a French trial of 174 people with <em>severe</em> alcoholic hepatitis, adding 5 days of IV NAC to prednisolone cut 1-month mortality from 24% to 8%, and deaths from kidney failure caused by the liver (hepatorenal syndrome) and infections fell too. But 6-month mortality, the primary endpoint, missed significance (27% vs 38%, p=0.07).<sup class="cite"><a href="#r43">43</a></sup> That's a hospital drug regimen. For an outpatient drinker, NAC's case is the glutathione logic covered in the <a href="nac.html">NAC</a> and <a href="glutathione.html">Glutathione</a> entries, with no oral trial in alcohol-related liver disease.</p>
+<p class="evline"><span class="ev ev-mod">Moderate</span><span class="txt">for IV NAC in severe alcoholic hepatitis;</span> <span class="ev ev-inf">Inferred</span><span class="txt">for oral NAC in ordinary drinkers.</span></p>
+
+<h3><span class="h3num">V.2</span>Choline</h3>
+<p>Choline is needed to export fat from the liver as VLDL. In a UNC depletion study, 77% of men and 80% of postmenopausal women on a choline-free diet developed fatty liver or muscle damage within weeks. Six men did so even at the official Adequate Intake.<sup class="cite"><a href="#r42">42</a></sup> Eggs (about 150&nbsp;mg each) and beef liver are the dense sources. A drinker eating chicken breast and protein shakes may be short.</p>
+<p class="evline"><span class="ev ev-strong">Strong</span><span class="txt">that choline deficiency causes fatty liver in people;</span> <span class="ev ev-inf">Inferred</span><span class="txt">that it adds to alcohol's effect.</span></p>
+
+<h3><span class="h3num">V.3</span>Magnesium and the other micronutrients</h3>
+<p>A 2022 Glasgow review of 46 studies found observational evidence that magnesium deficiency speeds alcohol liver injury, and weak or negative evidence for folate, vitamin D, zinc and selenium. It supports supplementing only when someone is actually deficient.<sup class="cite"><a href="#r5">5</a></sup> Heavy drinkers lose magnesium in their urine, and serum levels miss tissue deficiency. See <a href="magnesium.html">Magnesium</a>.</p>
+<p class="evline"><span class="ev ev-mod">Moderate</span><span class="txt">observational.</span></p>
+
+<h3><span class="h3num">V.4</span>The cooking fat</h3>
+<p>Covered in <a href="#part-i">I.3</a>. It's left out of every supplement list because nobody sells it.</p>
+</section>
+
+<!-- ============================ PART VI ============================ -->
+<section>
+<div class="part-head" id="part-vi">
+  <div class="part-num">PART&nbsp;VI</div>
   <h2>What To Do</h2>
 </div>
 
-<h3><span class="h3num">V.1</span>After a night out</h3>
+<h3><span class="h3num">VI.1</span>After a night out</h3>
 <ol>
-  <li><strong>Eat before and while drinking.</strong> Food in the stomach slows alcohol absorption.</li>
-  <li><strong>Water and salt.</strong> Alcohol makes you lose water, and salt helps you hold onto it. A pinch of salt in water, or a salty meal, works better than plain water. See <a href="sodium.html">Sodium</a>.</li>
+  <li><strong>Don't go far above your own usual amount.</strong> This is the single best-supported way to avoid a hangover (II.2), and it beats everything below it.</li>
+  <li><strong>Eat before and while drinking.</strong> Food in the stomach slows alcohol absorption. Better supported than the glucose-versus-fructose argument in II.4.</li>
+  <li><strong>Water and salt</strong>, if it helps you specifically. Alcohol suppresses vasopressin and you lose pure water into urine, but trials of extra water find no effect on symptoms, and total body water doesn't change (II.1). Treat a pinch of salt in water as a personal remedy for a pounding heart at night, not as hydration science. See <a href="sodium.html">Sodium</a>.</li>
   <li><strong>Don't take acetaminophen (Tylenol) for the hangover headache.</strong> Alcohol and acetaminophen both use up the liver's glutathione.</li>
-  <li><strong>Morning:</strong> coffee if it sits well, eggs, and thiamine 50&ndash;100&nbsp;mg if you drink regularly. DHM, NAC and the rest are unproven for hangovers.<sup class="cite"><a href="#r10">10</a></sup></li>
+  <li><strong>Morning:</strong> coffee if it sits well, eggs, and thiamine 50&ndash;100&nbsp;mg if you drink regularly. DHM, NAC and the rest are unproven for hangovers, and NAC specifically has two null trials.<sup class="cite"><a href="#r10">10</a>,<a href="#r52">52</a>,<a href="#r53">53</a></sup></li>
 </ol>
 
-<h3><span class="h3num">V.2</span>Recovering from a heavy stretch (4&ndash;8 weeks)</h3>
+<h3><span class="h3num">VI.2</span>Recovering from a heavy stretch (4&ndash;8 weeks)</h3>
 <ol>
   <li><strong>Stop or cut way down.</strong> This is the treatment. Everything below is support.</li>
-  <li><strong>Get baseline labs</strong> at the start: GGT, ALT, AST, a full blood count (MCV, red-cell size, rises with heavy drinking), platelets and albumin. Repeat at about 6 weeks. If your GGT and ALT normalise, the problem was fat and inflammation. If AST is more than about twice ALT, platelets are low, or the numbers don't move, ask for a FibroScan, done at least a week, preferably a month, after your last drink (<a href="#part-ii">II.2</a>). FIB-4, calculated from age, AST, ALT and platelets, is a free first screen.</li>
+  <li><strong>Get baseline labs</strong> at the start: GGT, ALT, AST, a full blood count (MCV, red-cell size, rises with heavy drinking), platelets and albumin. Repeat at about 6 weeks. If your GGT and ALT normalise, the problem was fat and inflammation. If AST is more than about twice ALT, platelets are low, or the numbers don't move, ask for a FibroScan, done at least a week, preferably a month, after your last drink (<a href="#part-iii">III.2</a>). FIB-4, calculated from age, AST, ALT and platelets, is a free first screen.</li>
   <li><strong>Eat for the liver:</strong> protein at every meal. Eggs daily and some beef liver for choline. Wild-caught oily fish. Beets and arugula for nitrate. Cook in butter, tallow, ghee or red palm oil, not seed oils (<a href="#part-i">I.3</a>, <a href="linoleic-acid.html">Linoleic Acid</a>).</li>
   <li><strong>Coffee:</strong> 2&ndash;4 cups a day if tolerated; decaf counts.<sup class="cite"><a href="#r27">27</a></sup></li>
   <li><strong>Thiamine</strong> 100&nbsp;mg a day (or benfotiamine) and <strong>magnesium</strong> (glycinate, 200&ndash;400&nbsp;mg elemental) through the stretch.</li>
@@ -723,7 +1083,7 @@ footer.end b{color:var(--moss);}
   <li><strong>Skip:</strong> TUDCA, resveratrol, high-dose vitamin E (unless a doctor is treating NASH), and anything sold as a "liver detox" blend.</li>
 </ol>
 
-<h3><span class="h3num">V.3</span>If you drink heavily every day</h3>
+<h3><span class="h3num">VI.3</span>If you drink heavily every day</h3>
 <p>Get medical help to stop. Withdrawal after daily heavy drinking can cause seizures and delirium tremens, which can kill. Detox is done with medication, and thiamine is given <em>before</em> any glucose, because glucose given to someone low on thiamine can bring on Wernicke's encephalopathy.<sup class="cite"><a href="#r12">12</a></sup></p>
 
 <div class="safety" id="safety">
@@ -759,6 +1119,7 @@ footer.end b{color:var(--moss);}
 <li><b>The fat-type finding is animal-only.</b> It's consistent across rats and mice and over decades, but no human trial has randomised drinkers to saturated versus polyunsaturated fat.</li>
 <li><b>The taurine dose conversion is approximate.</b> Body-surface-area scaling is the FDA convention for starting doses, not a proof that 17&nbsp;g a day would harm a person.</li>
 <li><b>The coffee data are observational.</b> They're large and consistent, and include alcoholic cirrhosis specifically, but people who drink coffee differ from those who don't in ways adjustment can't fully remove.</li>
+<li><b>The hangover model in Part&nbsp;II is mechanism, not evidence.</b> Its two ends are solid clinical toxicology &mdash; ethanol blocks methanol clearance, formate inhibits complex&nbsp;IV &mdash; but nobody has measured formate in a hungover person and shown it tracks severity, and the glucose-versus-fructose limb rests on a 1976 result its own authors reported as non-significant. Betaine, glycine and folinic acid have never been tested against a hangover.</li>
 </ul>
 <p class="lim-close">The trial this field needs is boring: heavy drinkers cutting down, randomised to a seed-oil-free, choline- and protein-adequate diet or their usual diet, with FibroScan and enzymes at 8 and 24 weeks. That would test the dietary background the animal studies point to, and nobody sells it.</p>
 </div>
@@ -829,14 +1190,38 @@ footer.end b{color:var(--moss);}
 <li id="r42">Fischer LM, daCosta KA, Kwock L, et al. Sex and menopausal status influence human dietary requirements for the nutrient choline. <span class="j">Am J Clin Nutr</span> 2007;85(5):1275&ndash;1285. PMID 17490963.</li>
 <li id="r43">Nguyen-Khac E, Thevenot T, Piquet MA, et al. Glucocorticoids plus N-acetylcysteine in severe alcoholic hepatitis. <span class="j">N Engl J Med</span> 2011;365(19):1781&ndash;1789. PMID 22070475. <span class="note">Funded by the French Programme Hospitalier de Recherche Clinique.</span></li>
 </ol>
+
+<div class="ref-group">The hangover</div>
+<ol class="refs">
+<li id="r44">Rohsenow DJ, Howland J, Arnedt JT, et al. Intoxication with bourbon versus vodka: effects on hangover, sleep, and next-day neurocognitive performance in young adults. <span class="j">Alcohol Clin Exp Res</span> 2010;34(3):509&ndash;518. PMID 20028364. <span class="note">Blinding failed: 84% identified placebo and 83.7% identified bourbon, against 38.5% for vodka.</span></li>
+<li id="r45">Ylikahri RH, Leino T, Huttunen MO, et al. Effects of fructose and glucose on ethanol-induced metabolic changes and on the intensity of alcohol intoxication and hangover. <span class="j">Eur J Clin Invest</span> 1976;6(1):93&ndash;102. PMID 1253812. <span class="note">The glucose-worsens-hangover result was borderline and reported as not significant.</span></li>
+<li id="r46">Kohnke S, Meek CL, Hakendorf P, et al. Grape or grain but never the twain? A randomized controlled multiarm matched-triplet crossover trial of beer and wine. <span class="j">Am J Clin Nutr</span> 2019;109(2):345&ndash;352. PMID 30753321.</li>
+<li id="r47">van Schrojenstein Lantman M, Mackus M, Otten LS, et al. Updating the definition of the alcohol hangover. <span class="j">J Clin Med</span> 2020;9(3):823. PMID 32197381. <span class="note">Source for perceived drunkenness outperforming blood alcohol as a predictor.</span></li>
+<li id="r48">van de Loo AJAE, Mackus M, Kwon O, et al. The inflammatory response to alcohol consumption and its role in the pathology of alcohol hangover. <span class="j">J Clin Med</span> 2020;9(7):2081. PMID 32630717. <span class="note">Also the source for the inconsistent oxidative-stress markers and the null acetaldehyde correlation.</span></li>
+<li id="r49">Mackus M, van de Loo AJAE, Garssen J, et al. The role of alcohol metabolism in the pathology of alcohol hangover. <span class="j">J Clin Med</span> 2020;9(11):3421. PMID 33113870. <span class="note">Proposes the disulfiram experiment.</span></li>
+<li id="r50">Wall TL, Horn SM, Johnson ML, et al. Hangover symptoms in Asian Americans with variations in the aldehyde dehydrogenase (ALDH2) gene. <span class="j">J Stud Alcohol</span> 2000;61(1):13&ndash;17. PMID 10627091. <span class="note">Self-reported expectation of hangover, not measured hangover.</span></li>
+<li id="r51">Lee MH, Kwak JH, Jeon G, et al. Red ginseng relieves the effects of alcohol consumption and hangover symptoms in healthy men: a randomized crossover study. <span class="j">Food Funct</span> 2014;5(3):528&ndash;534. PMID 24458173. <span class="note">Ginseng-company sponsored and unblinded; cited for the direction of the acetaldehyde change, not the benefit.</span></li>
+<li id="r52">Kim MJ, Kim BH, Yun JM, et al. The use of N-acetylcysteine in the prevention of hangover: a randomized trial. <span class="j">Sci Rep</span> 2021;11(1):13397. PMID 34183702. <span class="note">Author correction at PMID 34290383.</span></li>
+<li id="r53">Torruellas C, French SW, Medici V, et al. N-acetylcysteine ineffective in alleviating hangover from binge drinking: a clinical study. <span class="j">Toxics</span> 2024;12(8):585. PMID 39195687.</li>
+<li id="r54">van de Loo AJAE, Bervoets AC, Mooren L, et al. Alcohol hangover versus dehydration revisited: the effect of drinking water to prevent or alleviate the alcohol hangover. <span class="j">Alcohol</span> 2024;121:11&ndash;17. PMID 39069212.</li>
+<li id="r55">Water intake during drinking does not alleviate hangover symptoms. <span class="j">Front Pharmacol</span> 2026. PMID 42375618. <span class="note">Checked against the abstract only; author list not recorded here.</span></li>
+<li id="r56">Christmas article: pharmacological over-the-counter treatment for hangovers in a pragmatic, open-label, parallel-group trial. <span class="j">Ugeskr Laeger</span> 2026;188. PMID 43164255. <span class="note">A Christmas-issue paper: pragmatic, open-label and not blinded. Weak as a null result, and cited as such.</span></li>
+<li id="r57">Ylikahri RH, Leino T, Huttunen MO. Elimination half-life of methanol during hangover. <span class="j">Pharmacol Toxicol</span> 1987;60(3):213&ndash;216. PMID 3588516.</li>
+<li id="r58">Helander A, Beck O, Jones AW. Urinary excretion of methanol and 5-hydroxytryptophol as biochemical markers of recent drinking in the hangover state. <span class="j">Alcohol Alcohol</span> 1998;33(4):400&ndash;406. PMID 9719404.</li>
+<li id="r59">Hafer G, Agarwal DP, Goedde HW. Concentration changes of methanol in blood samples during an experimentally induced alcohol hangover state. <span class="j">Addict Biol</span> 2005;10(4):333&ndash;337. PMID 16318957.</li>
+<li id="r60">Mackus M, Loo AJ, Korte-Bouws GAH, et al. Urine methanol concentration and alcohol hangover severity. <span class="j">Alcohol</span> 2017;59:37&ndash;41. PMID 28262186. &mdash; and, for the toxicology of formate and folate: Barceloux DG, Bond GR, Krenzelok EP, et al. American Academy of Clinical Toxicology practice guidelines on the treatment of methanol poisoning. <span class="j">J Toxicol Clin Toxicol</span> 2002;40(4):415&ndash;446. PMID 12216995. <span class="note">The negative methanol study and the guideline are grouped here because both are cited in II.3 and II.4. The guideline recommends intravenous folinic acid as an adjunct; human evidence for the folate adjunct specifically is weak, and one review calls tetrahydrofolate a minor route of formate elimination.</span></li>
+<li id="r61">Eriksson CJP, Metsala M, Moykkynen T, et al. L-cysteine containing vitamin supplement which prevents or alleviates alcohol-related hangover symptoms: nausea, headache, stress and anxiety. <span class="j">Alcohol Alcohol</span> 2020;55(6):660&ndash;666. PMID 32808029. <span class="note">Corrigendum at PMID 32856069. Cited as an example of weak reporting: one-tailed p-values, no group means, episode-level n.</span></li>
+<li id="r62">Kharbanda KK, Todero SL, King AL, et al. Betaine treatment attenuates chronic ethanol-induced hepatic steatosis and alterations to the mitochondrial respiratory chain proteome. <span class="j">Int J Hepatol</span> 2012;2012:962183. PMID 22187660. <span class="note">Mouse work; no hangover data for betaine exists.</span></li>
+<li id="r63">Verster JC, Vermeulen SA, van de Loo AJAE, et al. Randomised double-blind placebo-controlled intervention study on the nutritional efficacy of a food for special medical purposes (FSMP) and a dietary supplement in reducing the symptoms of veisalgia. <span class="j">BMJ Nutr Prev Health</span> 2020;3(2):269&ndash;277. PMID 33235969.</li>
+</ol>
 </section>
 
 <div style="margin-top:44px">
-  <span class="tag">Alcohol</span><span class="tag">Liver</span><span class="tag">Fatty Liver</span><span class="tag">Alcoholic Hepatitis</span><span class="tag">Cirrhosis</span><span class="tag">FibroScan</span><span class="tag">Acetaldehyde</span><span class="tag">Endotoxin</span><span class="tag">Linoleic Acid</span><span class="tag">Coffee</span><span class="tag">Thiamine</span><span class="tag">Milk Thistle</span><span class="tag">Taurine</span><span class="tag">TUDCA</span><span class="tag">Vitamin E</span><span class="tag">NAC</span><span class="tag">Choline</span><span class="tag">Hangover</span><span class="tag">Adjudication</span>
+  <span class="tag">Alcohol</span><span class="tag">Liver</span><span class="tag">Fatty Liver</span><span class="tag">Alcoholic Hepatitis</span><span class="tag">Cirrhosis</span><span class="tag">FibroScan</span><span class="tag">Acetaldehyde</span><span class="tag">Endotoxin</span><span class="tag">Linoleic Acid</span><span class="tag">Coffee</span><span class="tag">Thiamine</span><span class="tag">Milk Thistle</span><span class="tag">Taurine</span><span class="tag">TUDCA</span><span class="tag">Vitamin E</span><span class="tag">NAC</span><span class="tag">Choline</span><span class="tag">Hangover</span><span class="tag">Methanol</span><span class="tag">Formate</span><span class="tag">Folate</span><span class="tag">Betaine</span><span class="tag">Glycine</span><span class="tag">Mitochondria</span><span class="tag">Adjudication</span>
 </div>
 
 <footer class="end">
-  <p><b>A note on sourcing.</b> The X post and its replies were read in full through the fxtwitter API. All 43 references were checked against their PubMed abstracts in this session. Not checked against full text: the AASLD guidance (ref 2), the funding of the tocotrienol trial (ref 40), and the participant numbers in the benfotiamine trial beyond the abstract. Uncited but standard: the ADH/ALDH/CYP2E1 pathway and the NADH shift; alcohol's diuretic effect through vasopressin; steatosis clearing within weeks of abstinence; the US acetaminophen liver warning; withdrawal seizures and delirium tremens; thiamine before glucose; liver-injury case reports for green tea extract, kava, niacin, ashwagandha and turmeric; vitamin A's added liver toxicity with alcohol; ~150&nbsp;mg choline per egg; 800&nbsp;IU natural vitamin E &asymp; 536&nbsp;mg. Spoon conversions for glycine and taurine powders are approximate.</p>
+  <p><b>A note on sourcing.</b> The X post and its replies were read in full through the fxtwitter API. All 63 references were checked against their PubMed abstracts; 1&ndash;43 in the original session and 44&ndash;63 when Part&nbsp;II was added in December&nbsp;2026. Not checked against full text: the AASLD guidance (ref 2), the funding of the tocotrienol trial (ref 40), and the participant numbers in the benfotiamine trial beyond the abstract. Uncited but standard: the ADH/ALDH/CYP2E1 pathway and the NADH shift; alcohol's diuretic effect through vasopressin; steatosis clearing within weeks of abstinence; the US acetaminophen liver warning; withdrawal seizures and delirium tremens; thiamine before glucose; liver-injury case reports for green tea extract, kava, niacin, ashwagandha and turmeric; vitamin A's added liver toxicity with alcohol; ~150&nbsp;mg choline per egg; 800&nbsp;IU natural vitamin E &asymp; 536&nbsp;mg. Spoon conversions for glycine and taurine powders are approximate. Uncited but standard in Part&nbsp;II: the competition between ethanol and methanol at ADH; formate inhibition of cytochrome c oxidase; the serine synthesis branch off 3-phosphoglycerate and the SHMT, MTHFR, methionine synthase and BHMT reactions; the glycine cleavage system consuming THF; fructose bypassing phosphofructokinase; betaine as trimethylglycine from beets and choline oxidation; that methanol itself is a mild intoxicant while formaldehyde and formate carry the toxicity; that folinic acid enters the pool through MTHFS into the methenyl and 10-formyl-THF branch and so does not require methionine synthase, which is mechanism-level inference rather than a measured clinical comparison; and the composition figures behind the glycine dose arithmetic (collagen about 22% glycine, two glycines per magnesium in magnesium glycinate). Romaine folate figures come from USDA Standard Reference and Foundation Foods, which disagree, and both are given. The J-curve note in II.5 is a position, not a cited result.</p>
   <p>Related papers: <a href="metabolic-health.html">Metabolic Health</a> for the terrain framework, <a href="linoleic-acid.html">Linoleic Acid</a> for the seed-oil mechanism behind I.3, and <a href="statins.html">Statins &amp; LDL</a> for the nitrate pathway.</p>
 </footer>
 
