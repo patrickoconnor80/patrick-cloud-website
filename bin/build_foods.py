@@ -224,6 +224,10 @@ INGREDIENTS = [
 ('170277','Agave syrup',21,'1 tbsp','Ingredients',''),
 ('173039','Grapefruit juice',62,'2 oz','Ingredients',''),
 ('174842','Club soda',118,'4 oz','Ingredients',''),
+# sheet-pan sausage and peppers
+('174586','Italian sausage, pork',105,'1 link cooked','Ingredients',''),
+('171620','Bratwurst, pork',105,'1 link cooked','Ingredients',''),
+('173871','Turkey sausage',105,'1 link cooked','Ingredients',''),
 ]
 
 # Ingredients USDA doesn't have, as weighted mixes of SR foods (same format as RECIPES).
@@ -322,6 +326,7 @@ PROXIES = {
     '174217': ('174216', 'prot'),  # mussels, cooked <- raw
     '171975': ('174214', 'prot'),  # clams, cooked <- raw
     '174239': ('175132', 'prot'),  # fish roe, cooked <- raw
+    '174586': ('171620', 'prot'),  # Italian sausage, cooked <- bratwurst, cooked (glycine)
     '174062': ('174539', 'prot'),  # clam chowder, ready-to-serve <- prepared with 2% milk
 }
 
