@@ -410,11 +410,13 @@
     c.querySelectorAll('.say-fr, .say-btn').forEach(function (n) { n.remove(); });
     return c.textContent.replace(/\([^)]*\)/g, ' ').replace(/…/g, ' ').replace(/\s\/\s/g, ', ').replace(/\s+/g, ' ').trim();
   }
+  /* Some voices read "est-ce que" as three syllables (ess-suh-kuh). Respell it for the voice only, so it comes out "ess kuh". */
+  function spoken(t) { return t.replace(/est[-\u2011 ]ce (?=qu)/gi, 'esse '); }
   function clearMarks() { document.querySelectorAll('.speaking').forEach(function (n) { n.classList.remove('speaking'); }); }
   function speak(els) {
     synth.cancel(); clearMarks();
     els.forEach(function (el) {
-      var u = new SpeechSynthesisUtterance(textOf(el));
+      var u = new SpeechSynthesisUtterance(spoken(textOf(el)));
       u.lang = voice ? voice.lang : 'fr-FR';
       if (voice) u.voice = voice;
       u.rate = slow ? 0.6 : 0.9;
